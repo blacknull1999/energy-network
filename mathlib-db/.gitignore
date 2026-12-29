@@ -4,5 +4,3 @@ data.new/
 src/
 __pycache__/
 *.pyc
-# tải lại bằng hf/fetch_mathlibgraph.py
-hf/MathlibGraph/
