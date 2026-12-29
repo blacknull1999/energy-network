@@ -13,7 +13,7 @@ Ba công cụ AI cho Lean 4 / Mathlib, chạy offline trên CPU.
 ## Tệp lớn: Git LFS
 
 Mã nguồn, kết quả, nhật ký và dữ liệu nhỏ (dưới 20 MB mỗi tệp) là tệp git thường.
-19 tệp lớn (khoảng 1,9 GB) lưu bằng Git LFS; [`assets.tsv`](assets.tsv) ghi đường dẫn và SHA-256 của từng tệp.
+Các tệp lớn (khoảng 2,3 GB) lưu bằng Git LFS; [`assets.tsv`](assets.tsv) ghi đường dẫn và SHA-256 của từng tệp.
 
 ```
 git lfs install
@@ -35,6 +35,8 @@ Không có git-lfs: `python3 scripts/fetch_assets.py` tải từng tệp qua HTT
 | `lnn-reasoner/runs/main/pool_emb.pt` | 86 MB |
 | `lnn-reasoner/data_current/pool_emb.pt` | 108 MB |
 | `lean-liquid/ckpt/small_{p1,p2,diff}/last.pt` | 207 MB mỗi tệp (có trạng thái optimizer, để huấn luyện tiếp) |
+| `mathlib-db/hf/MathlibGraph/` | 424 MB, bản sao dataset Hugging Face `MathNetwork/MathlibGraph` (Apache-2.0), revision `8c706461` |
+| `third_party/mathlib4/mathlib4-v4.21.0-src.tar.gz` | 18 MB, mã nguồn Mathlib v4.21.0 (Apache-2.0), xem [README](third_party/mathlib4/README.md) |
 
 Máy không có mạng: clone (có LFS) trên máy có mạng rồi chép cả thư mục sang.
 
@@ -44,8 +46,7 @@ Máy không có mạng: clone (có LFS) trên máy có mạng rồi chép cả t
   lấy từ goedel-workbook-lean427, DeepSeek-Prover-V2, Seed-Prover, Kimina-Prover và trang demo ProofOptimizer. Các nguồn này không ghi rõ giấy phép cho phép phân phối lại dữ liệu, nên repo chỉ có cách tải và dựng lại:
   `bash setup.sh && python3 collect.py && python3 make_splits.py`, rồi `shorten.py` cho `pairs_real.jsonl` (xem `lean-liquid/README.md`).
   Bảng tổng hợp kết quả (`results/summary*.txt`, `results_summary.json`) vẫn có trong repo.
-- **MathlibGraph** (`mathlib-db/hf/MathlibGraph/`, 424 MB, Apache-2.0): tải lại bằng `python3 mathlib-db/hf/fetch_mathlibgraph.py`. Chỉ cần khi dựng lại kho từ đầu; bản dựng sẵn trong `mathlib-db/pack/` đã chứa các cạnh phụ thuộc từ dataset này.
-- **Mathlib, Lean, REPL** (`lean-liquid/mathlib-project/`): `lean-liquid/setup.sh` cài Lean 4.21.0, Mathlib v4.21.0 (bộ đệm dựng sẵn) và REPL.
+- **Bản Mathlib đã biên dịch và các gói phụ thuộc** (batteries, aesop, …): bản trên máy dự án không đầy đủ, nên repo chỉ có mã nguồn Mathlib v4.21.0 (`third_party/mathlib4/`). `lean-liquid/setup.sh` tải Lean 4.21.0, bản Mathlib biên dịch sẵn và REPL.
 - `mathlib-db/data/` (1,6 GB sau khi giải nén) và `lnn-reasoner/runs/energy/cands.pt` (bộ đệm tạm): dựng lại hoặc giải nén từ `mathlib-db/pack/`.
 
 Nguồn và giấy phép của dữ liệu bên thứ ba: [`NOTICE.md`](NOTICE.md).
