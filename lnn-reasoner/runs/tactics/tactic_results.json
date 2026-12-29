@@ -1,0 +1,23 @@
+{
+ "val": {
+  "n": 533,
+  "first_tactic_acc": 0.43151969981238275,
+  "first_tactic_acc_majority": 0.2607879924953096,
+  "tactic_set_F1": 0.49249701848752725,
+  "tactic_set_F1_majority_top3": 0.3801591362566972
+ },
+ "random": {
+  "n": 1060,
+  "first_tactic_acc": 0.35094339622641507,
+  "first_tactic_acc_majority": 0.2632075471698113,
+  "tactic_set_F1": 0.43014165080202815,
+  "tactic_set_F1_majority_top3": 0.3912351432634451
+ },
+ "novel": {
+  "n": 1051,
+  "first_tactic_acc": 0.2588011417697431,
+  "first_tactic_acc_majority": 0.29686013320647003,
+  "tactic_set_F1": 0.3525508401103073,
+  "tactic_set_F1_majority_top3": 0.3844360312485907
+ }
+}

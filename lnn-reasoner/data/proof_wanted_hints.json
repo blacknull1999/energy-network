@@ -1,0 +1,208 @@
+[
+ {
+  "name": "IsNonarchimedeanLocalField.isAdicComplete",
+  "module": "Mathlib.NumberTheory.LocalField.Basic",
+  "comment": "",
+  "hint_names": []
+ },
+ {
+  "name": "SimpleGraph.conway_99",
+  "module": "Mathlib.Combinatorics.SimpleGraph.StronglyRegular",
+  "comment": "/-- **Conway's 99-graph problem** (from https://oeis.org/A248380/a248380.pdf) can be reformulated as the existence of a strongly regular graph with params (99, 14, 1, 2). This is an open problem, and has no known proof of existence. -/",
+  "hint_names": []
+ },
+ {
+  "name": "ContinuousMap.HomotopyEquiv.nonempty_homeomorph_sphere",
+  "module": "Mathlib.Geometry.Manifold.PoincareConjecture",
+  "comment": "/-- The generalized topological Poincaré conjecture. - For n = 2 it follows from the classification of surfaces. - For n ≥ 5 it was proven by Stephen Smale in 1961 assuming M admits a smooth structure;   Newman (1966) and Connell (1967) proved it without the condition. - For n = 4 it was proven by Michael Freedman in 1982. - For n = 3 it was proven by Grigori Perelman in 2003. -/",
+  "hint_names": []
+ },
+ {
+  "name": "SimplyConnectedSpace.nonempty_homeomorph_sphere_three",
+  "module": "Mathlib.Geometry.Manifold.PoincareConjecture",
+  "comment": "/-- The 3-dimensional topological Poincaré conjecture (proven by Perelman) -/",
+  "hint_names": []
+ },
+ {
+  "name": "SimplyConnectedSpace.nonempty_diffeomorph_sphere_three",
+  "module": "Mathlib.Geometry.Manifold.PoincareConjecture",
+  "comment": "/-- The 3-dimensional smooth Poincaré conjecture (proven by Perelman) -/",
+  "hint_names": []
+ },
+ {
+  "name": "exists_homeomorph_isEmpty_diffeomorph_sphere_seven",
+  "module": "Mathlib.Geometry.Manifold.PoincareConjecture",
+  "comment": "/-- The existence of an exotic 7-sphere (due to John Milnor) -/",
+  "hint_names": []
+ },
+ {
+  "name": "exists_open_nonempty_homeomorph_isEmpty_diffeomorph_euclideanSpace_four",
+  "module": "Mathlib.Geometry.Manifold.PoincareConjecture",
+  "comment": "/-- The existence of a small exotic ℝ⁴, i.e. an open subset of ℝ⁴ that is homeomorphic but not diffeomorphic to ℝ⁴. See https://en.wikipedia.org/wiki/Exotic_R4. -/",
+  "hint_names": []
+ },
+ {
+  "name": "Manifold.IsSmoothEmbedding.contMDiff",
+  "module": "Mathlib.Geometry.Manifold.SmoothEmbedding",
+  "comment": "-- combine isImmersion with `hf.isImmersion.contMDiff` (once proven)",
+  "hint_names": []
+ },
+ {
+  "name": "Manifold.IsSmoothEmbedding.comp",
+  "module": "Mathlib.Geometry.Manifold.SmoothEmbedding",
+  "comment": "-- use IsImmersion.comp and IsEmbedding.comp /-- The composition of two smooth embeddings between Banach manifolds is a smooth embedding. -/",
+  "hint_names": [
+   "Topology.IsEmbedding.comp"
+  ]
+ },
+ {
+  "name": "Manifold.Diffeomorph.isSmoothEmbedding",
+  "module": "Mathlib.Geometry.Manifold.SmoothEmbedding",
+  "comment": "-- TODO: prove the same result for local diffeomorphisms and deduce it as a corollary",
+  "hint_names": []
+ },
+ {
+  "name": "IsPreprimitive.is_two_pretransitive'",
+  "module": "Mathlib.GroupTheory.GroupAction.Jordan",
+  "comment": "-- Wielandt claims that this is proved by the same method as above.",
+  "hint_names": []
+ },
+ {
+  "name": "is_two_preprimitive_strong_jordan",
+  "module": "Mathlib.GroupTheory.GroupAction.Jordan",
+  "comment": "-- Wielandt claims that this stronger version is proved in the same way",
+  "hint_names": []
+ },
+ {
+  "name": "Equiv.Perm.alternatingGroup_le_of_isPreprimitive_of_isCycle_mem",
+  "module": "Mathlib.GroupTheory.GroupAction.Jordan",
+  "comment": "/-- A primitive subgroup of `Equiv.Perm α` that contains a cycle of prime order contains the alternating group. -/",
+  "hint_names": []
+ },
+ {
+  "name": "CategoryTheory.Limits.IsCofiltered.preorder_of_cofiltered",
+  "module": "Mathlib.CategoryTheory.Limits.Shapes.Countable",
+  "comment": "@[stacks 0032]",
+  "hint_names": []
+ },
+ {
+  "name": "CategoryTheory.Limits.IsCofiltered.preorder_of_cofiltered_countable",
+  "module": "Mathlib.CategoryTheory.Limits.Shapes.Countable",
+  "comment": "/-- The proof of `preorder_of_cofiltered` should give a countable `I` in the case that `J` is a countable category. -/",
+  "hint_names": []
+ },
+ {
+  "name": "CategoryTheory.Limits.IsCofiltered.hasCofilteredCountableLimits_of_hasSequentialLimits",
+  "module": "Mathlib.CategoryTheory.Limits.Shapes.Countable",
+  "comment": "/-- Put together `sequentialFunctor_initial` and `preorder_of_cofiltered_countable`. -/",
+  "hint_names": []
+ },
+ {
+  "name": "CategoryTheory.Limits.IsCofiltered.hasCountableLimits_of_hasFiniteLimits_and_hasSequentialLimits",
+  "module": "Mathlib.CategoryTheory.Limits.Shapes.Countable",
+  "comment": "/-- This is the countable version of `CategoryTheory.Limits.has_limits_of_finite_and_cofiltered`, given all of the above. -/",
+  "hint_names": [
+   "CategoryTheory.Limits.has_limits_of_finite_and_cofiltered"
+  ]
+ },
+ {
+  "name": "CategoryTheory.Limits.IsCofiltered.hasCountableColimits_of_hasFiniteColimits_and_hasSequentialColimits",
+  "module": "Mathlib.CategoryTheory.Limits.Shapes.Countable",
+  "comment": "/-- For this we need to dualize this whole section. -/",
+  "hint_names": []
+ },
+ {
+  "name": "ConvexCone.isOpen_hull",
+  "module": "Mathlib.Analysis.Convex.Cone.Basic",
+  "comment": "-- FIXME: This is necessary for the proof below but triggers the `unusedSectionVars` linter. -- variable [IsStrictOrderedRing 𝕜] [IsTopologicalAddGroup M] in /-- This is true essentially by `Submodule.span_eq_iUnion_nat`, except that `Submodule` currently doesn't support that use case. See https://leanprover.zulipchat.com/#narrow/channel/116395-maths/topic/G-submodules/with/514426583 -/",
+  "hint_names": [
+   "Submodule.span_eq_iUnion_nat"
+  ]
+ },
+ {
+  "name": "chudnovskySum_eq_pi_inv",
+  "module": "Mathlib.Analysis.Real.Pi.Chudnovsky",
+  "comment": "/-- **Chudnovsky's formula**: The sum equals `π⁻¹` -/",
+  "hint_names": []
+ },
+ {
+  "name": "Turing.TM2ComputableInPolyTime.comp",
+  "module": "Mathlib.Computability.TMComputable",
+  "comment": "/-- For any two polynomial time Multi-tape Turing Machines, there exists another polynomial time multi-tape Turing Machine that composes their operations. This machine can work by simply having one tape for each tape in both of the composed TMs. It first carries out the operations of the first TM on the tapes associated with the first TM, then copies the output tape of the first TM to the input ta",
+  "hint_names": []
+ },
+ {
+  "name": "EReal.recENNReal_neg_coe_ennreal",
+  "module": "Mathlib.Data.EReal.Operations",
+  "comment": "",
+  "hint_names": []
+ },
+ {
+  "name": "CartanMatrix.E₆_det",
+  "module": "Mathlib.Data.Matrix.Cartan",
+  "comment": "/-! The determinants of E₆, E₇, E₈ are 3, 2, 1 respectively. `decide` fails for these larger matrices without increasing the max recursion depth. We could write manual proofs (e.g., expanding via `det_succ_column_zero`), but prefer to wait for a more principled determinant tactic. -/",
+  "hint_names": [
+   "Matrix.det_succ_column_zero"
+  ]
+ },
+ {
+  "name": "CartanMatrix.E₇_det",
+  "module": "Mathlib.Data.Matrix.Cartan",
+  "comment": "",
+  "hint_names": []
+ },
+ {
+  "name": "CartanMatrix.E₈_det",
+  "module": "Mathlib.Data.Matrix.Cartan",
+  "comment": "",
+  "hint_names": []
+ },
+ {
+  "name": "MvPolynomial.fin_ringKrullDim_eq_add_of_isNoetherianRing",
+  "module": "Mathlib.RingTheory.KrullDimension.Basic",
+  "comment": "",
+  "hint_names": []
+ },
+ {
+  "name": "LinearMap.isSemisimpleModule_of_injective",
+  "module": "Mathlib.RingTheory.SimpleModule.Basic",
+  "comment": "-- TODO: generalize Submodule.equivMapOfInjective from InvPair to RingHomSurjective",
+  "hint_names": []
+ },
+ {
+  "name": "LinearMap.isSemisimpleModule_of_surjective",
+  "module": "Mathlib.RingTheory.SimpleModule.Basic",
+  "comment": "--TODO: generalize LinearMap.quotKerEquivOfSurjective to SemilinearMaps + RingHomSurjective",
+  "hint_names": []
+ },
+ {
+  "name": "IsSemiprimaryRing.mulOpposite",
+  "module": "Mathlib.RingTheory.SimpleModule.WedderburnArtin",
+  "comment": "-- Need left-right symmetry of Jacobson radical",
+  "hint_names": []
+ },
+ {
+  "name": "isSemiprimaryRing_mulOpposite_iff",
+  "module": "Mathlib.RingTheory.SimpleModule.WedderburnArtin",
+  "comment": "",
+  "hint_names": []
+ },
+ {
+  "name": "IsArtinianRing.isNoetherianRing_iff_isArtinianRing_mulOpposite",
+  "module": "Mathlib.RingTheory.SimpleModule.WedderburnArtin",
+  "comment": "-- A left Artinian ring is right Noetherian iff it is right Artinian. To be left as an `example`.",
+  "hint_names": []
+ },
+ {
+  "name": "Matrix.det_map'",
+  "module": "Mathlib.LinearAlgebra.Determinant",
+  "comment": "-- TODO: show `(f x).det = x.det` for when `f : Matrix m m K →ₐ[K] Matrix m m K` -- (using Skolem-Noether)",
+  "hint_names": []
+ },
+ {
+  "name": "Matrix.trace_map'",
+  "module": "Mathlib.LinearAlgebra.Trace",
+  "comment": "-- TODO: show `(f x).trace = x.trace` for when `f : Matrix m m K →ₐ[K] Matrix m m K` -- (using Skolem-Noether)",
+  "hint_names": []
+ }
+]

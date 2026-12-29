@@ -1,0 +1,103 @@
+{
+ "proofs_checked": 193,
+ "ProofOptimizer_7B (their demo outputs, iterative)": {
+  "n": 193,
+  "mean_orig": 350.419689119171,
+  "mean_final": 81.95854922279793,
+  "mean_per_proof_reduction": 0.8747074120279903,
+  "shortened": 193
+ },
+ "symbolic Lean-only shortener": {
+  "n": 193,
+  "mean_orig": 350.419689119171,
+  "mean_final": 285.440414507772,
+  "mean_per_proof_reduction": 0.5061160653588699,
+  "shortened": 165
+ },
+ "results/results_model_full_minif2f.jsonl: [same problems] symbolic only": {
+  "n": 193,
+  "mean_orig": 350.419689119171,
+  "mean_final": 285.440414507772,
+  "mean_per_proof_reduction": 0.5061160653588699,
+  "shortened": 165
+ },
+ "results/results_model_full_minif2f.jsonl: [same problems] ProofOptimizer 7B": {
+  "n": 193,
+  "mean_orig": 350.419689119171,
+  "mean_final": 81.95854922279793,
+  "mean_per_proof_reduction": 0.8747074120279903,
+  "shortened": 193
+ },
+ "results/results_model_full_minif2f.jsonl: greedy, 1 try": {
+  "n": 193,
+  "mean_orig": 350.419689119171,
+  "mean_final": 342.96891191709847,
+  "mean_per_proof_reduction": 0.13741286367940542,
+  "shortened": 28,
+  "success_rate": 0.14507772020725387
+ },
+ "results/results_model_full_minif2f.jsonl: best of greedy+samples, round 1": {
+  "n": 193,
+  "mean_orig": 350.419689119171,
+  "mean_final": 335.9015544041451,
+  "mean_per_proof_reduction": 0.23655818190966132,
+  "shortened": 49
+ },
+ "results/results_model_full_minif2f.jsonl: after all rounds": {
+  "n": 193,
+  "mean_orig": 350.419689119171,
+  "mean_final": 335.9015544041451,
+  "mean_per_proof_reduction": 0.23655818190966132,
+  "shortened": 49
+ },
+ "results/results_model_full_minif2f.jsonl: best of model and symbolic": {
+  "n": 193,
+  "mean_orig": 350.419689119171,
+  "mean_final": 285.440414507772,
+  "mean_per_proof_reduction": 0.5061160653588699,
+  "shortened": 165
+ },
+ "results/results_model_diff_minif2f_partial.jsonl: [same problems] symbolic only": {
+  "n": 69,
+  "mean_orig": 317.57971014492756,
+  "mean_final": 256.3768115942029,
+  "mean_per_proof_reduction": 0.5621998648701212,
+  "shortened": 60
+ },
+ "results/results_model_diff_minif2f_partial.jsonl: [same problems] ProofOptimizer 7B": {
+  "n": 69,
+  "mean_orig": 317.57971014492756,
+  "mean_final": 92.97101449275362,
+  "mean_per_proof_reduction": 0.8641503788368383,
+  "shortened": 69
+ },
+ "results/results_model_diff_minif2f_partial.jsonl: greedy, 1 try": {
+  "n": 69,
+  "mean_orig": 317.57971014492756,
+  "mean_final": 317.57971014492756,
+  "mean_per_proof_reduction": 0.0,
+  "shortened": 0,
+  "success_rate": 0.0
+ },
+ "results/results_model_diff_minif2f_partial.jsonl: best of greedy+samples, round 1": {
+  "n": 69,
+  "mean_orig": 317.57971014492756,
+  "mean_final": 309.0289855072464,
+  "mean_per_proof_reduction": 0.14244623223977237,
+  "shortened": 11
+ },
+ "results/results_model_diff_minif2f_partial.jsonl: after all rounds": {
+  "n": 69,
+  "mean_orig": 317.57971014492756,
+  "mean_final": 308.69565217391306,
+  "mean_per_proof_reduction": 0.1491405041514356,
+  "shortened": 11
+ },
+ "results/results_model_diff_minif2f_partial.jsonl: best of model and symbolic": {
+  "n": 69,
+  "mean_orig": 317.57971014492756,
+  "mean_final": 256.3768115942029,
+  "mean_per_proof_reduction": 0.5621998648701212,
+  "shortened": 60
+ }
+}

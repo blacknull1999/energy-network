@@ -1,0 +1,27 @@
+suggestions done 300
+chunk 0 191s
+chunk 1 218s
+chunk 3 238s
+chunk 2 286s
+{
+ "random": {
+  "n_sampled": 150,
+  "n_checkable": 150,
+  "none": 3,
+  "tfidf": 17,
+  "dense": 22,
+  "energy": 24,
+  "gold": 31,
+  "energy_only_not_none": 21
+ },
+ "novel": {
+  "n_sampled": 150,
+  "n_checkable": 150,
+  "none": 3,
+  "tfidf": 23,
+  "dense": 24,
+  "energy": 28,
+  "gold": 44,
+  "energy_only_not_none": 25
+ }
+}

@@ -1,0 +1,5 @@
+Putnam: 74 problems, 63 original proofs compile with Lean 4.21 / Mathlib v4.21.0 in both runs
+ProofOptimizer 7B (published)    mean 1438 -> 837  per-proof -56.0%  shortened 63
+symbolic Lean-only               mean 1438 -> 1409  per-proof -8.0%  shortened 40
+LiquidLM 17M best of 1+4         mean 1438 -> 1437  per-proof -1.5%  shortened 1
+LiquidLM greedy valid & shorter: 1 ; prompt longer than 3000 tokens (model not run): 15

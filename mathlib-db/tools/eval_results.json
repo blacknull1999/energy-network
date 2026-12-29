@@ -1,0 +1,649 @@
+{
+ "nl_handwritten/bm25": {
+  "n": 32,
+  "top1": 15,
+  "top5": 22,
+  "top10": 23,
+  "median_ms": 5.5,
+  "p95_ms": 12.81,
+  "misses": [
+   [
+    "there are infinitely many prime numbers",
+    [
+     "Finite.exists_infinite_fiber",
+     "Nat.infinite_setOfPred_prime_modEq_one",
+     "Finite.exists_ne_map_eq_of_infinite"
+    ]
+   ],
+   [
+    "if a prime divides a product then it divides one of the factors",
+    [
+     "PrimeMultiset.factorMultiset_prod",
+     "prime_factors_irreducible",
+     "Nat.prod_primeFactors_dvd_iff"
+    ]
+   ],
+   [
+    "Fermat's little theorem",
+    [
+     "FermatLastTheoremWith.fermatLastTheoremWith'",
+     "FermatLastTheoremWith.mono",
+     "FermatLastTheoremFor.mono"
+    ]
+   ],
+   [
+    "the image of a compact set under a continuous function is compact",
+    [
+     "IsSeqCompact.image",
+     "IsSeqCompact.range",
+     "IsCountablyCompact.image"
+    ]
+   ],
+   [
+    "a bounded monotone sequence converges to its supremum",
+    [
+     "MeasureTheory.tendsto_of_integral_tendsto_of_monotone",
+     "Real.tendsto_atTop_csSup_of_monotoneOn_bddAbove_nat_Ici",
+     "MeasureTheory.ExistsSeqTendstoAe.seqTendstoAeSeq_strictMono"
+    ]
+   ],
+   [
+    "Bezout identity for gcd",
+    [
+     "IsBezout.iff_span_pair_isPrincipal",
+     "Function.Surjective.isBezout",
+     "ValuationRing.iff_local_bezout_domain"
+    ]
+   ],
+   [
+    "Chinese remainder theorem",
+    [
+     "Nat.chineseRemainder_modEq_unique",
+     "Nat.chineseRemainderOfList_nil",
+     "Nat.chineseRemainderOfList_modEq_unique"
+    ]
+   ],
+   [
+    "sum of a finite geometric series",
+    [
+     "formalMultilinearSeries_geometric_eq_ofScalars",
+     "NNReal.hasSum_geometric",
+     "EulerProduct.prod_filter_prime_geometric_eq_tsum_factoredNumbers"
+    ]
+   ],
+   [
+    "pigeonhole principle",
+    [
+     "Cardinal.infinite_pigeonhole",
+     "Finite.exists_infinite_fiber",
+     "Fintype.exists_lt_card_fiber_of_nsmul_lt_card"
+    ]
+   ],
+   [
+    "a prime number is at least two",
+    [
+     "Equiv.Perm.two_le_of_mem_cycleType",
+     "Nat.two_le_of_mem_primesBelow",
+     "Nat.two_le_of_mem_primesLE"
+    ]
+   ]
+  ]
+ },
+ "nl_handwritten/m2v": {
+  "n": 32,
+  "top1": 18,
+  "top5": 27,
+  "top10": 28,
+  "median_ms": 9.44,
+  "p95_ms": 11.01,
+  "misses": [
+   [
+    "there are infinitely many prime numbers",
+    [
+     "Nat.isEquivalent_primeCounting",
+     "Nat.prime_iff_prime_int",
+     "Nat.Prime.prime"
+    ]
+   ],
+   [
+    "a bounded monotone sequence converges to its supremum",
+    [
+     "Monotone.sup",
+     "MonotoneOn.sup",
+     "Monotone.sSup"
+    ]
+   ],
+   [
+    "sum of a finite geometric series",
+    [
+     "NNReal.hasSum_geometric",
+     "Finset.sum_mul_sum",
+     "tsum_geometric_of_norm_lt_one"
+    ]
+   ],
+   [
+    "pigeonhole principle",
+    [
+     "Fintype.exists_lt_card_fiber_of_mul_lt_card",
+     "Finset.exists_card_fiber_lt_of_card_lt_nsmul",
+     "Finset.exists_lt_card_fiber_of_nsmul_lt_card_of_maps_to"
+    ]
+   ],
+   [
+    "a prime number is at least two",
+    [
+     "Equiv.Perm.two_le_of_mem_cycleType",
+     "Nat.two_le_of_mem_primesBelow",
+     "Nat.two_le_of_mem_primesLE"
+    ]
+   ]
+  ]
+ },
+ "nl_handwritten/bge": {
+  "n": 32,
+  "top1": 18,
+  "top5": 25,
+  "top10": 29,
+  "median_ms": 14.14,
+  "p95_ms": 17.51,
+  "misses": [
+   [
+    "if a prime divides a product then it divides one of the factors",
+    [
+     "Polynomial.dvd_iff_isRoot",
+     "Nat.exists_infinite_primes",
+     "Nat.prod_primeFactors_dvd"
+    ]
+   ],
+   [
+    "a continuous function on a compact set attains its maximum",
+    [
+     "Metric.uniformContinuous_iff",
+     "FirstOrder.Language.Theory.isSatisfiable_iff_isFinitelySatisfiable",
+     "isCompact_iff_isSeqCompact"
+    ]
+   ],
+   [
+    "AM-GM inequality two numbers 2ab at most a squared plus b squared",
+    [
+     "Nat.Prime.sq_add_sq",
+     "inner_mul_inner_self_le",
+     "MeasureTheory.mul_meas_ge_le_lintegral"
+    ]
+   ],
+   [
+    "sum of a finite geometric series",
+    [
+     "tsum_geometric_of_norm_lt_one",
+     "Nat.Prime.sq_add_sq",
+     "tsum_geometric_two"
+    ]
+   ],
+   [
+    "pigeonhole principle",
+    [
+     "add_pow",
+     "Nat.Partition.card_odds_eq_card_distincts",
+     "Finset.exists_le_card_fiber_of_nsmul_le_card_of_maps_to"
+    ]
+   ],
+   [
+    "a group of prime order is cyclic",
+    [
+     "IsCyclic",
+     "AddCommGroup.equiv_free_prod_directSum_zmod",
+     "Equiv.Perm"
+    ]
+   ],
+   [
+    "a prime number is at least two",
+    [
+     "Nat.two_le_of_mem_primesBelow",
+     "Equiv.Perm.two_le_of_mem_cycleType",
+     "Nat.two_le_of_mem_primesLE"
+    ]
+   ]
+  ]
+ },
+ "nl_handwritten/hybrid_m2v": {
+  "n": 32,
+  "top1": 20,
+  "top5": 24,
+  "top10": 27,
+  "median_ms": 9.94,
+  "p95_ms": 12.05,
+  "misses": [
+   [
+    "if a prime divides a product then it divides one of the factors",
+    [
+     "UniqueFactorizationMonoid.dvd_of_dvd_mul_right_of_no_prime_factors",
+     "Prime.dvd_prod_iff",
+     "UniqueFactorizationMonoid.dvd_of_dvd_mul_left_of_no_prime_factors"
+    ]
+   ],
+   [
+    "Fermat's little theorem",
+    [
+     "FermatLastTheoremWith.fermatLastTheoremWith'",
+     "FermatLastTheoremWith.mono",
+     "FermatLastTheoremFor.mono"
+    ]
+   ],
+   [
+    "the image of a compact set under a continuous function is compact",
+    [
+     "Subtype.isCompact_iff",
+     "HasCompactSupport.isCompact_range",
+     "IsSeqCompact.image"
+    ]
+   ],
+   [
+    "a bounded monotone sequence converges to its supremum",
+    [
+     "MeasureTheory.tendsto_of_integral_tendsto_of_monotone",
+     "Real.tendsto_atTop_csSup_of_monotoneOn_bddAbove_nat_Ici",
+     "iSup_eq_of_tendsto"
+    ]
+   ],
+   [
+    "Bezout identity for gcd",
+    [
+     "IsBezout.tfae",
+     "IsBezout.TFAE",
+     "IsBezout.toGCDDomain"
+    ]
+   ],
+   [
+    "sum of a finite geometric series",
+    [
+     "NNReal.hasSum_geometric",
+     "tsum_geometric_of_norm_lt_one",
+     "formalMultilinearSeries_geometric_eq_ofScalars"
+    ]
+   ],
+   [
+    "pigeonhole principle",
+    [
+     "Fintype.exists_lt_card_fiber_of_mul_lt_card",
+     "Cardinal.infinite_pigeonhole",
+     "Fintype.exists_lt_card_fiber_of_nsmul_lt_card"
+    ]
+   ],
+   [
+    "a prime number is at least two",
+    [
+     "Equiv.Perm.two_le_of_mem_cycleType",
+     "Nat.two_le_of_mem_primesBelow",
+     "Nat.two_le_of_mem_primesLE"
+    ]
+   ]
+  ]
+ },
+ "nl_handwritten/hybrid_bge": {
+  "n": 32,
+  "top1": 22,
+  "top5": 24,
+  "top10": 26,
+  "median_ms": 14.64,
+  "p95_ms": 18.64,
+  "misses": [
+   [
+    "if a prime divides a product then it divides one of the factors",
+    [
+     "Nat.prod_primeFactors_dvd_iff",
+     "Nat.prod_primeFactors_dvd",
+     "Prime.dvd_prod_iff"
+    ]
+   ],
+   [
+    "Fermat's little theorem",
+    [
+     "FermatLastTheoremWith.fermatLastTheoremWith'",
+     "fermatLastTheoremFor_zero",
+     "not_fermatLastTheoremFor_one"
+    ]
+   ],
+   [
+    "the image of a compact set under a continuous function is compact",
+    [
+     "IsSeqCompact.image",
+     "IsCountablyCompact.image",
+     "TopologicalSpace.Compacts.map"
+    ]
+   ],
+   [
+    "Bezout identity for gcd",
+    [
+     "IsBezout.tfae",
+     "IsBezout.TFAE",
+     "IsBezout.associated_gcd_gcd"
+    ]
+   ],
+   [
+    "AM-GM inequality two numbers 2ab at most a squared plus b squared",
+    [
+     "Nat.Prime.sq_add_sq",
+     "NNReal.sqrt_mul_le_half_add",
+     "NNReal.sqrt_mul_lt_half_add_of_ne"
+    ]
+   ],
+   [
+    "sum of a finite geometric series",
+    [
+     "tsum_geometric_of_norm_lt_one",
+     "NNReal.hasSum_geometric",
+     "tsum_geometric_two'"
+    ]
+   ],
+   [
+    "pigeonhole principle",
+    [
+     "Cardinal.infinite_pigeonhole",
+     "Finite.exists_infinite_fiber",
+     "Finset.exists_lt_card_fiber_of_nsmul_lt_card_of_maps_to"
+    ]
+   ],
+   [
+    "a prime number is at least two",
+    [
+     "Nat.two_le_of_mem_primesBelow",
+     "Equiv.Perm.two_le_of_mem_cycleType",
+     "Nat.two_le_of_mem_primesLE"
+    ]
+   ]
+  ]
+ },
+ "famous_theorems_100_1000/bm25": {
+  "n": 281,
+  "top1": 80,
+  "top5": 139,
+  "top10": 164,
+  "median_ms": 2.03,
+  "p95_ms": 4.42
+ },
+ "famous_theorems_100_1000/hybrid_m2v": {
+  "n": 281,
+  "top1": 74,
+  "top5": 137,
+  "top10": 171,
+  "median_ms": 8.84,
+  "p95_ms": 11.59
+ },
+ "famous_theorems_100_1000/hybrid_bge": {
+  "n": 281,
+  "top1": 100,
+  "top5": 160,
+  "top10": 188,
+  "median_ms": 11.62,
+  "p95_ms": 13.58
+ },
+ "lean_statement/struct": {
+  "n": 25,
+  "top1": 23,
+  "top5": 24,
+  "top10": 24,
+  "median_ms": 11.96,
+  "p95_ms": 202.45,
+  "exact_hits": 22,
+  "rows": [
+   [
+    "Irrational (√2)",
+    1,
+    "exact",
+    "irrational_sqrt_two"
+   ],
+   [
+    "(pp : Nat.Prime p) : p ∣ m * n ↔ p ∣ m ∨ p ∣ n",
+    1,
+    "exact",
+    "Nat.Prime.dvd_mul"
+   ],
+   [
+    "|a + b| ≤ |a| + |b|",
+    1,
+    "exact",
+    "abs_add_le"
+   ],
+   [
+    "a + b = b + a",
+    1,
+    "exact",
+    "add_comm"
+   ],
+   [
+    "b + a = a + b",
+    1,
+    "exact",
+    "add_comm"
+   ],
+   [
+    "x * y = y * x",
+    1,
+    "exact",
+    "mul_comm"
+   ],
+   [
+    "(ha : a ≠ 0) : a ^ (p - 1) = 1",
+    2,
+    "exact",
+    "FiniteField.pow_card_sub_one_eq_one"
+   ],
+   [
+    "‖⟪x, y⟫‖ ≤ ‖x‖ * ‖y‖",
+    1,
+    "exact",
+    "norm_inner_le_norm"
+   ],
+   [
+    "det (M * N) = det M * det N",
+    1,
+    "exact",
+    "Matrix.det_mul"
+   ],
+   [
+    "det (A * B) = det B * det A",
+    1,
+    "exact-nf",
+    "Matrix.det_mul"
+   ],
+   [
+    "deriv sin = cos",
+    1,
+    "exact",
+    "Real.deriv_sin"
+   ],
+   [
+    "exp (x + y) = exp x * exp y",
+    1,
+    "exact",
+    "Complex.exp_add"
+   ],
+   [
+    "exp (a + b) = exp b * exp a",
+    1,
+    "exact-nf",
+    "Complex.exp_add"
+   ],
+   [
+    "0 ≤ a ^ 2",
+    1,
+    "exact",
+    "sq_nonneg"
+   ],
+   [
+    "a ^ 2 ≥ 0",
+    1,
+    "exact-nf",
+    "sq_nonneg"
+   ],
+   [
+    "(hx : x ≠ 0) (hy : y ≠ 0) : log (x * y) = log x + log y",
+    1,
+    "exact",
+    "Real.log_mul"
+   ],
+   [
+    "(hy : y ≠ 0) (hx : x ≠ 0) : log (x * y) = log x + log y",
+    1,
+    "exact",
+    "Real.log_mul"
+   ],
+   [
+    "0 < n !",
+    1,
+    "exact",
+    "Nat.factorial_pos"
+   ],
+   [
+    "(h : x ≠ 1) : ∑ i ∈ range n, x ^ i = (x ^ n - 1) / (x - 1)",
+    1,
+    "exact",
+    "geom_sum_eq"
+   ],
+   [
+    "(hs : IsCompact s) (hf : Continuous f) : IsCompact (f '' s)",
+    1,
+    "exact",
+    "IsCompact.image"
+   ],
+   [
+    "(x + y) ^ n = ∑ m ∈ range (n + 1), x ^ m * y ^ (n - m) * n.choose m",
+    null,
+    null,
+    null
+   ],
+   [
+    "a * (b + c) = a * b + a * c",
+    1,
+    "exact",
+    "mul_add"
+   ],
+   [
+    "(a + b) * c = a * c + b * c",
+    1,
+    "exact",
+    "add_mul"
+   ],
+   [
+    "2 + 3 = 3 + 2",
+    1,
+    "goal",
+    "add_comm"
+   ],
+   [
+    "exp (1 + 2) = exp 1 * exp 2",
+    1,
+    "goal",
+    "Complex.exp_add"
+   ]
+  ]
+ },
+ "chain": {
+  "n": 8,
+  "main_theorem_found": 7,
+  "all_pieces_found": 7,
+  "median_ms": 8.98,
+  "max_ms": 103.51,
+  "rows": [
+   [
+    "Continuous (fun x => Real.exp x + Real.sin x)",
+    [
+     "Continuous.add",
+     "WithSeminorms.continuous_seminorm",
+     "Continuous.uncurry_left"
+    ],
+    [
+     "Complex.continuous_exp",
+     "Complex.continuous_sin",
+     "NormedSpace.exp_continuous",
+     "Real.Angle.continuous_sin",
+     "Real.continuous_exp",
+     "Real.continuous_sin"
+    ]
+   ],
+   [
+    "(h : 0 < x) : 0 < Real.exp x * x",
+    [
+     "mul_pos",
+     "mul_pos_of_neg_of_neg",
+     "ENNReal.mul_pos"
+    ],
+    [
+     "Real.exp_pos",
+     "WithZero.exp_pos"
+    ]
+   ],
+   [
+    "Irrational (√3)",
+    [
+     "Nat.Prime.irrational_sqrt",
+     "Mathlib.Meta.NormNum.irrational_sqrt_rat_of_num",
+     "Mathlib.Meta.NormNum.irrational_sqrt_rat_of_den"
+    ],
+    [
+     "Int.prime_three",
+     "Nat.prime_three"
+    ]
+   ],
+   [
+    "(hs : IsCompact s) : IsCompact (Real.exp '' s)",
+    [
+     "IsCompact.image",
+     "IsCompact.image_of_continuousOn",
+     "spectrum.isCompact"
+    ],
+    [
+     "Complex.continuous_exp",
+     "NormedSpace.exp_continuous",
+     "Real.continuous_exp"
+    ]
+   ],
+   [
+    "Continuous (fun x => Real.sin x * Real.cos x)",
+    [
+     "Continuous.mul",
+     "WithSeminorms.continuous_seminorm",
+     "Continuous.uncurry_left"
+    ],
+    [
+     "Complex.continuous_cos",
+     "Complex.continuous_sin",
+     "Real.Angle.continuous_cos",
+     "Real.Angle.continuous_sin",
+     "Real.continuous_cos",
+     "Real.continuous_sin"
+    ]
+   ],
+   [
+    "(ha : 0 ≤ a) (hb : 0 ≤ b) : 0 ≤ a * b",
+    [
+     "mul_nonneg",
+     "mul_nonneg_of_nonpos_of_nonpos",
+     "Left.mul_nonneg"
+    ],
+    []
+   ],
+   [
+    "0 < Real.exp 1 + Real.exp 2",
+    [
+     "unitInterval.add_pos",
+     "EReal.add_pos_of_pos_of_nonneg",
+     "Left.pos_add_of_left"
+    ],
+    []
+   ],
+   [
+    "Differentiable ℝ (fun x => Real.exp x * Real.sin x)",
+    [
+     "Differentiable.mul",
+     "SchwartzMap.differentiable",
+     "Conformal.differentiable"
+    ],
+    [
+     "Real.differentiable_exp",
+     "Real.differentiable_sin"
+    ]
+   ]
+  ]
+ }
+}

@@ -1,0 +1,6 @@
+torch>=2.3
+tokenizers>=0.20,<0.23
+numpy
+zstandard
+pyarrow
+matplotlib

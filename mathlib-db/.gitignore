@@ -1,0 +1,10 @@
+data/
+data.prev/
+data.new/
+src/
+__pycache__/
+*.pyc
+# tải từ Release (scripts/fetch_assets.py)
+pack/*.part*
+# tải lại bằng hf/fetch_mathlibgraph.py
+hf/MathlibGraph/

@@ -1,0 +1,26 @@
+small: 17.25M params
+data: real pairs 221, concise proofs for synthesis 30086
+step 0 loss 1.156 ema 1.156 lr 2.0e-05 bs (8, 745) tok/s 885 elapsed 0.1m
+step 25 loss 0.732 ema 1.048 lr 5.2e-04 bs (21, 284) tok/s 1057 elapsed 2.4m
+step 50 loss 0.789 ema 0.920 lr 1.0e-03 bs (16, 365) tok/s 994 elapsed 5.1m
+step 75 loss 0.833 ema 0.873 lr 9.9e-04 bs (20, 305) tok/s 990 elapsed 7.6m
+step 100 loss 0.724 ema 0.815 lr 9.8e-04 bs (24, 252) tok/s 999 elapsed 10.0m
+step 125 loss 0.570 ema 0.770 lr 9.8e-04 bs (18, 337) tok/s 972 elapsed 12.8m
+data: real pairs 242, concise proofs for synthesis 30086
+step 150 loss 0.476 ema 0.732 lr 9.7e-04 bs (6, 916) tok/s 954 elapsed 15.6m
+step 175 loss 0.738 ema 0.688 lr 9.5e-04 bs (6, 977) tok/s 952 elapsed 18.2m
+step 200 loss 0.535 ema 0.628 lr 9.4e-04 bs (6, 899) tok/s 946 elapsed 20.9m
+step 225 loss 1.076 ema 0.603 lr 9.2e-04 bs (24, 253) tok/s 946 elapsed 23.5m
+step 250 loss 0.448 ema 0.590 lr 9.1e-04 bs (14, 426) tok/s 944 elapsed 26.2m
+step 275 loss 0.438 ema 0.553 lr 8.9e-04 bs (7, 861) tok/s 938 elapsed 29.0m
+data: real pairs 246, concise proofs for synthesis 30086
+step 300 loss 0.355 ema 0.551 lr 8.7e-04 bs (11, 532) tok/s 934 elapsed 31.7m
+step 325 loss 0.406 ema 0.494 lr 8.5e-04 bs (16, 380) tok/s 930 elapsed 34.5m
+step 350 loss 0.614 ema 0.490 lr 8.2e-04 bs (7, 774) tok/s 932 elapsed 37.1m
+step 375 loss 0.579 ema 0.473 lr 8.0e-04 bs (18, 328) tok/s 929 elapsed 39.9m
+step 400 loss 0.331 ema 0.452 lr 7.8e-04 bs (7, 864) tok/s 922 elapsed 42.9m
+step 425 loss 0.415 ema 0.458 lr 7.5e-04 bs (12, 489) tok/s 920 elapsed 45.6m
+data: real pairs 246, concise proofs for synthesis 30086
+step 450 loss 0.593 ema 0.452 lr 7.2e-04 bs (8, 752) tok/s 915 elapsed 48.6m
+step 475 loss 0.589 ema 0.432 lr 6.9e-04 bs (9, 664) tok/s 916 elapsed 51.2m
+step 500 loss 0.242 ema 0.401 lr 6.7e-04 bs (16, 369) tok/s 918 elapsed 53.8m

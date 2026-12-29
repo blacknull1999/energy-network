@@ -1,0 +1,87 @@
+po_putnam_0 4096 -> 4096 po 3134 47s
+po_putnam_1 1773 -> 1773 po 1410 21s
+po_putnam_2 593 -> 593 po 504 18s
+po_putnam_3 1003 -> None po 762 10s
+po_putnam_4 1836 -> 1836 po 1139 61s
+po_putnam_5 2004 -> 2004 po 1454 28s
+po_putnam_6 1795 -> 1795 po 1022 19s
+po_putnam_7 2594 -> 2594 po 1423 34s
+po_putnam_8 1242 -> 1242 po 188 32s
+po_putnam_9 2348 -> 2348 po 1267 20s
+po_putnam_10 1075 -> 1075 po 516 38s
+po_putnam_11 2285 -> 2285 po 1881 11s
+po_putnam_12 1183 -> None po 39 56s
+po_putnam_13 1140 -> 1140 po 78 18s
+po_putnam_14 944 -> 944 po 189 6s
+po_putnam_15 2514 -> 2514 po 1796 13s
+po_putnam_16 2183 -> 2183 po 1741 102s
+po_putnam_17 1057 -> 1057 po 345 32s
+po_putnam_18 608 -> 608 po 81 9s
+po_putnam_19 2435 -> 2435 po 899 20s
+po_putnam_20 1645 -> 1645 po 622 22s
+po_putnam_21 264 -> 264 po 85 16s
+po_putnam_22 269 -> 269 po 3 10s
+po_putnam_23 1383 -> 1383 po 656 14s
+po_putnam_24 5012 -> None po 1931 67s
+po_putnam_25 1024 -> 1024 po 284 40s
+po_putnam_26 1622 -> None po 536 7s
+po_putnam_27 961 -> 961 po 345 6s
+po_putnam_28 189 -> 189 po 32 11s
+po_putnam_29 189 -> 189 po 54 8s
+po_putnam_30 81 -> 81 po 1 11s
+po_putnam_31 2127 -> None po 572 12s
+po_putnam_32 1021 -> 1021 po 293 100s
+po_putnam_33 2156 -> 2156 po 1336 75s
+po_putnam_34 2464 -> 2464 po 1842 17s
+po_putnam_35 188 -> 188 po 22 17s
+po_putnam_36 195 -> 195 po 18 9s
+po_putnam_37 340 -> 340 po 38 21s
+po_putnam_38 353 -> 353 po 130 23s
+po_putnam_40 602 -> 602 po 243 12s
+po_putnam_41 3368 -> 3368 po 3001 49s
+po_putnam_42 3475 -> 3475 po 3064 9s
+po_putnam_43 1218 -> 1218 po 679 34s
+po_putnam_44 718 -> 718 po 174 36s
+po_putnam_45 867 -> None po 305 49s
+po_putnam_46 493 -> 493 po 193 12s
+po_putnam_47 4143 -> 4143 po 3745 11s
+po_putnam_48 1565 -> 1565 po 1065 37s
+po_putnam_49 221 -> 221 po 59 21s
+po_putnam_50 4041 -> 4041 po 3464 26s
+po_putnam_51 1203 -> 1203 po 255 23s
+po_putnam_52 713 -> 713 po 103 30s
+po_putnam_53 351 -> 351 po 79 26s
+po_putnam_54 1168 -> 1168 po 915 30s
+po_putnam_55 94 -> 94 po 13 10s
+po_putnam_56 3241 -> 3241 po 2914 15s
+po_putnam_57 2390 -> None po 1869 29s
+po_putnam_58 1830 -> 1830 po 873 20s
+po_putnam_59 3212 -> 3212 po 664 7s
+po_putnam_60 3339 -> 3339 po 1534 14s
+po_putnam_61 1204 -> 1204 po 536 15s
+po_putnam_62 1552 -> 1552 po 882 16s
+po_putnam_63 5517 -> None po 4299 45s
+po_putnam_64 220 -> 220 po 27 14s
+po_putnam_65 866 -> 866 po 464 24s
+po_putnam_66 691 -> 691 po 66 37s
+po_putnam_67 1124 -> 1124 po 769 34s
+po_putnam_68 263 -> 263 po 151 11s
+po_putnam_69 2271 -> 2271 po 859 16s
+po_putnam_70 2127 -> 2127 po 1104 30s
+po_putnam_71 1552 -> None po 92 47s
+po_putnam_72 1238 -> None po 93 56s
+po_putnam_73 26 -> 1 po 1 2s
+po_putnam_74 2438 -> None po 1137 48s
+Traceback (most recent call last):
+  File "/home/user/ll/evaluate.py", line 70, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/ll/evaluate.py", line 32, in main
+    repls[r['header']] = Repl(r['header'])
+                         ~~~~^^^^^^^^^^^^^
+  File "/home/user/ll/repl.py", line 15, in __init__
+    self.start()
+    ~~~~~~~~~~^^
+  File "/home/user/ll/repl.py", line 26, in start
+    raise RuntimeError(f'header failed: {r}')
+RuntimeError: header failed: None

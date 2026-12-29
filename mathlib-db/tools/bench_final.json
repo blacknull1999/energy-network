@@ -1,0 +1,63 @@
+{
+ "startup_ms": 13.0,
+ "tên → id (LMDB)": {
+  "median_us": 1.6,
+  "p95_us": 2.3
+ },
+ "tên → bản ghi (LMDB)": {
+  "median_us": 8.0,
+  "p95_us": 12.3
+ },
+ "bản ghi đầy đủ + chứng minh": {
+  "median_us": 21.2,
+  "p95_us": 35.2
+ },
+ "tiền tố tên": {
+  "median_us": 1134.4,
+  "p95_us": 2989.1
+ },
+ "ai dùng X (mmap)": {
+  "median_us": 0.7,
+  "p95_us": 82.4
+ },
+ "X cần gì (mmap)": {
+  "median_us": 1.4,
+  "p95_us": 95.2
+ },
+ "bao đóng phụ thuộc": {
+  "median_us": 510.3,
+  "p95_us": 8063.9
+ },
+ "từ khoá BM25 (Tantivy)": {
+  "median_us": 837.7,
+  "p95_us": 2497.8
+ },
+ "chuỗi ký hiệu (Tantivy 3-gram)": {
+  "median_us": 399.0,
+  "p95_us": 3474.5
+ },
+ "cấu trúc: dạng chuẩn băm": {
+  "median_us": 113.4,
+  "p95_us": 1126.6
+ },
+ "cấu trúc: khớp mẫu": {
+  "median_us": 180.0,
+  "p95_us": 4347.0
+ },
+ "suy ngược ghép mảnh (chain)": {
+  "median_us": 12507.6,
+  "p95_us": 74626.8
+ },
+ "ngôn ngữ tự nhiên: BM25": {
+  "median_us": 1580.8,
+  "p95_us": 3723.0
+ },
+ "ngôn ngữ tự nhiên: lai m2v": {
+  "median_us": 9118.5,
+  "p95_us": 9860.9
+ },
+ "ngôn ngữ tự nhiên: lai bge": {
+  "median_us": 13310.0,
+  "p95_us": 17954.2
+ }
+}

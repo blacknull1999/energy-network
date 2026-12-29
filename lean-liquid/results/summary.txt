@@ -1,0 +1,15 @@
+proofs_checked 193
+ProofOptimizer_7B (their demo outputs, iterative)            n=193 len 350->82  per-proof -87.5%  shortened 193
+symbolic Lean-only shortener                                 n=193 len 350->285  per-proof -50.6%  shortened 165
+results/results_model_full_minif2f.jsonl: [same problems] symbolic only n=193 len 350->285  per-proof -50.6%  shortened 165
+results/results_model_full_minif2f.jsonl: [same problems] ProofOptimizer 7B n=193 len 350->82  per-proof -87.5%  shortened 193
+results/results_model_full_minif2f.jsonl: greedy, 1 try      n=193 len 350->343  per-proof -13.7%  shortened 28  success 14.5%
+results/results_model_full_minif2f.jsonl: best of greedy+samples, round 1 n=193 len 350->336  per-proof -23.7%  shortened 49
+results/results_model_full_minif2f.jsonl: after all rounds   n=193 len 350->336  per-proof -23.7%  shortened 49
+results/results_model_full_minif2f.jsonl: best of model and symbolic n=193 len 350->285  per-proof -50.6%  shortened 165
+results/results_model_diff_minif2f_partial.jsonl: [same problems] symbolic only n= 69 len 318->256  per-proof -56.2%  shortened 60
+results/results_model_diff_minif2f_partial.jsonl: [same problems] ProofOptimizer 7B n= 69 len 318->93  per-proof -86.4%  shortened 69
+results/results_model_diff_minif2f_partial.jsonl: greedy, 1 try n= 69 len 318->318  per-proof -0.0%  shortened 0  success 0.0%
+results/results_model_diff_minif2f_partial.jsonl: best of greedy+samples, round 1 n= 69 len 318->309  per-proof -14.2%  shortened 11
+results/results_model_diff_minif2f_partial.jsonl: after all rounds n= 69 len 318->309  per-proof -14.9%  shortened 11
+results/results_model_diff_minif2f_partial.jsonl: best of model and symbolic n= 69 len 318->256  per-proof -56.2%  shortened 60

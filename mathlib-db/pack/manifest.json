@@ -1,0 +1,605 @@
+{
+ "commit": "e15f7cd33649",
+ "format": "tar.gz chia phần; ghép theo thứ tự part000, part001, ...",
+ "parts": [
+  {
+   "name": "mathlib-db-e15f7cd33649.tar.gz.part000",
+   "bytes": 99614720,
+   "sha256": "0f7338e5e51e29b86bf713378ca340cabbd0fd8698cdc6b2492f4e04b7127818"
+  },
+  {
+   "name": "mathlib-db-e15f7cd33649.tar.gz.part001",
+   "bytes": 99614720,
+   "sha256": "627a610f6e464bc686b2235ce5e6c3f29632f5291f64080d51fd830c8d3e051d"
+  },
+  {
+   "name": "mathlib-db-e15f7cd33649.tar.gz.part002",
+   "bytes": 99614720,
+   "sha256": "35401476270ac4a081dc2732914e80166bf31b2e893a1a354e099b67c6acdc83"
+  },
+  {
+   "name": "mathlib-db-e15f7cd33649.tar.gz.part003",
+   "bytes": 99614720,
+   "sha256": "fc46a09952a8b539bea3072c01d519fd7ae0a207057fc99ca8066209ee586125"
+  },
+  {
+   "name": "mathlib-db-e15f7cd33649.tar.gz.part004",
+   "bytes": 99614720,
+   "sha256": "06a6aa253dc8d2dd1662889426bbc9ada8930fabe7f351970815458f6b47105a"
+  },
+  {
+   "name": "mathlib-db-e15f7cd33649.tar.gz.part005",
+   "bytes": 99614720,
+   "sha256": "b173a9ce81f3a6fd8f1e10180634b16c9d52461564c541765884a1d0454acb62"
+  },
+  {
+   "name": "mathlib-db-e15f7cd33649.tar.gz.part006",
+   "bytes": 99614720,
+   "sha256": "cd76c0f1c9dd00e10909dc3ab60f814f697bf9537e1e8c02b636388b7a9c39a2"
+  },
+  {
+   "name": "mathlib-db-e15f7cd33649.tar.gz.part007",
+   "bytes": 99614720,
+   "sha256": "928569f18cef035b15935b1670db3be20c124d5ac3f68d422044e4edbfe0d4b0"
+  },
+  {
+   "name": "mathlib-db-e15f7cd33649.tar.gz.part008",
+   "bytes": 99614720,
+   "sha256": "b8f4b989e8fed55f8f4f82ec6aaf2ec80530b4b2d769c2ea739f644209de50b1"
+  },
+  {
+   "name": "mathlib-db-e15f7cd33649.tar.gz.part009",
+   "bytes": 99614720,
+   "sha256": "cf4e22eb7f163876f0f39bc99c559e26504caafb3cf7d994e2cdfed385ab87d3"
+  },
+  {
+   "name": "mathlib-db-e15f7cd33649.tar.gz.part010",
+   "bytes": 1635682,
+   "sha256": "787e15f63495081e681eee9246418f8726e9a214a9a33536192ae2a857cad4ce"
+  }
+ ],
+ "files": [
+  {
+   "path": "alias_ids.npy",
+   "bytes": 5168
+  },
+  {
+   "path": "alias_src.json",
+   "bytes": 13979
+  },
+  {
+   "path": "alias_vec_bge.npy",
+   "bytes": 967808
+  },
+  {
+   "path": "alias_vec_m2v.npy",
+   "bytes": 1290368
+  },
+  {
+   "path": "aliases.json",
+   "bytes": 89653
+  },
+  {
+   "path": "build_stats.json",
+   "bytes": 872
+  },
+  {
+   "path": "deps_needs.csr",
+   "bytes": 37256264
+  },
+  {
+   "path": "deps_uses.csr",
+   "bytes": 37256264
+  },
+  {
+   "path": "informal.py",
+   "bytes": 11200
+  },
+  {
+   "path": "lean_struct.py",
+   "bytes": 25386
+  },
+  {
+   "path": "mathlib_search.py",
+   "bytes": 33716
+  },
+  {
+   "path": "meta.json",
+   "bytes": 576
+  },
+  {
+   "path": "nl_ids.npy",
+   "bytes": 1220704
+  },
+  {
+   "path": "nl_ivf_bge.npz",
+   "bytes": 2011872
+  },
+  {
+   "path": "nl_ivf_m2v.npz",
+   "bytes": 2274016
+  },
+  {
+   "path": "nl_keys.npy",
+   "bytes": 4882432
+  },
+  {
+   "path": "nl_vec_bge.npy",
+   "bytes": 234350720
+  },
+  {
+   "path": "nl_vec_m2v.npy",
+   "bytes": 312467584
+  },
+  {
+   "path": "changes/e15f7cd33649.json",
+   "bytes": 13127
+  },
+  {
+   "path": "fast/struct_stats.json",
+   "bytes": 64
+  },
+  {
+   "path": "fast/kv.lmdb/data.mdb",
+   "bytes": 403697664
+  },
+  {
+   "path": "fast/struct.lmdb/data.mdb",
+   "bytes": 143695872
+  },
+  {
+   "path": "fast/tantivy_code/.managed.json",
+   "bytes": 990
+  },
+  {
+   "path": "fast/tantivy_code/.tantivy-meta.lock",
+   "bytes": 0
+  },
+  {
+   "path": "fast/tantivy_code/.tantivy-writer.lock",
+   "bytes": 0
+  },
+  {
+   "path": "fast/tantivy_code/47c5eaca913d4e19b05d57769fc6a090.fast",
+   "bytes": 202156
+  },
+  {
+   "path": "fast/tantivy_code/47c5eaca913d4e19b05d57769fc6a090.fieldnorm",
+   "bytes": 296218
+  },
+  {
+   "path": "fast/tantivy_code/47c5eaca913d4e19b05d57769fc6a090.idx",
+   "bytes": 3117514
+  },
+  {
+   "path": "fast/tantivy_code/47c5eaca913d4e19b05d57769fc6a090.pos",
+   "bytes": 1712968
+  },
+  {
+   "path": "fast/tantivy_code/47c5eaca913d4e19b05d57769fc6a090.store",
+   "bytes": 796701
+  },
+  {
+   "path": "fast/tantivy_code/47c5eaca913d4e19b05d57769fc6a090.term",
+   "bytes": 1559127
+  },
+  {
+   "path": "fast/tantivy_code/6caa519e94dc4be79e9c7cc979cb68c7.fast",
+   "bytes": 202214
+  },
+  {
+   "path": "fast/tantivy_code/6caa519e94dc4be79e9c7cc979cb68c7.fieldnorm",
+   "bytes": 295248
+  },
+  {
+   "path": "fast/tantivy_code/6caa519e94dc4be79e9c7cc979cb68c7.idx",
+   "bytes": 3118781
+  },
+  {
+   "path": "fast/tantivy_code/6caa519e94dc4be79e9c7cc979cb68c7.pos",
+   "bytes": 1721158
+  },
+  {
+   "path": "fast/tantivy_code/6caa519e94dc4be79e9c7cc979cb68c7.store",
+   "bytes": 794026
+  },
+  {
+   "path": "fast/tantivy_code/6caa519e94dc4be79e9c7cc979cb68c7.term",
+   "bytes": 1548384
+  },
+  {
+   "path": "fast/tantivy_code/aa5dfe69a7d44115afe32623601a6574.fast",
+   "bytes": 203059
+  },
+  {
+   "path": "fast/tantivy_code/aa5dfe69a7d44115afe32623601a6574.fieldnorm",
+   "bytes": 295084
+  },
+  {
+   "path": "fast/tantivy_code/aa5dfe69a7d44115afe32623601a6574.idx",
+   "bytes": 3108671
+  },
+  {
+   "path": "fast/tantivy_code/aa5dfe69a7d44115afe32623601a6574.pos",
+   "bytes": 1714129
+  },
+  {
+   "path": "fast/tantivy_code/aa5dfe69a7d44115afe32623601a6574.store",
+   "bytes": 794355
+  },
+  {
+   "path": "fast/tantivy_code/aa5dfe69a7d44115afe32623601a6574.term",
+   "bytes": 1551544
+  },
+  {
+   "path": "fast/tantivy_code/c1fd508e71894813b01d899b56772f22.fast",
+   "bytes": 203580
+  },
+  {
+   "path": "fast/tantivy_code/c1fd508e71894813b01d899b56772f22.fieldnorm",
+   "bytes": 294460
+  },
+  {
+   "path": "fast/tantivy_code/c1fd508e71894813b01d899b56772f22.idx",
+   "bytes": 3117722
+  },
+  {
+   "path": "fast/tantivy_code/c1fd508e71894813b01d899b56772f22.pos",
+   "bytes": 1718431
+  },
+  {
+   "path": "fast/tantivy_code/c1fd508e71894813b01d899b56772f22.store",
+   "bytes": 792015
+  },
+  {
+   "path": "fast/tantivy_code/c1fd508e71894813b01d899b56772f22.term",
+   "bytes": 1551213
+  },
+  {
+   "path": "fast/tantivy_code/meta.json",
+   "bytes": 1788
+  },
+  {
+   "path": "fast/tantivy_nl/.managed.json",
+   "bytes": 990
+  },
+  {
+   "path": "fast/tantivy_nl/.tantivy-meta.lock",
+   "bytes": 0
+  },
+  {
+   "path": "fast/tantivy_nl/.tantivy-writer.lock",
+   "bytes": 0
+  },
+  {
+   "path": "fast/tantivy_nl/57391d90112b48739c12c713d6c62dfb.fast",
+   "bytes": 157592
+  },
+  {
+   "path": "fast/tantivy_nl/57391d90112b48739c12c713d6c62dfb.fieldnorm",
+   "bytes": 303197
+  },
+  {
+   "path": "fast/tantivy_nl/57391d90112b48739c12c713d6c62dfb.idx",
+   "bytes": 2781195
+  },
+  {
+   "path": "fast/tantivy_nl/57391d90112b48739c12c713d6c62dfb.pos",
+   "bytes": 2027588
+  },
+  {
+   "path": "fast/tantivy_nl/57391d90112b48739c12c713d6c62dfb.store",
+   "bytes": 611605
+  },
+  {
+   "path": "fast/tantivy_nl/57391d90112b48739c12c713d6c62dfb.term",
+   "bytes": 819246
+  },
+  {
+   "path": "fast/tantivy_nl/5c6e152d9661446e9b0804292bf3e4b1.fast",
+   "bytes": 158165
+  },
+  {
+   "path": "fast/tantivy_nl/5c6e152d9661446e9b0804292bf3e4b1.fieldnorm",
+   "bytes": 305529
+  },
+  {
+   "path": "fast/tantivy_nl/5c6e152d9661446e9b0804292bf3e4b1.idx",
+   "bytes": 2801151
+  },
+  {
+   "path": "fast/tantivy_nl/5c6e152d9661446e9b0804292bf3e4b1.pos",
+   "bytes": 2041386
+  },
+  {
+   "path": "fast/tantivy_nl/5c6e152d9661446e9b0804292bf3e4b1.store",
+   "bytes": 616308
+  },
+  {
+   "path": "fast/tantivy_nl/5c6e152d9661446e9b0804292bf3e4b1.term",
+   "bytes": 821580
+  },
+  {
+   "path": "fast/tantivy_nl/6361a4696f3b4494969a49f4d95c0482.fast",
+   "bytes": 157333
+  },
+  {
+   "path": "fast/tantivy_nl/6361a4696f3b4494969a49f4d95c0482.fieldnorm",
+   "bytes": 304217
+  },
+  {
+   "path": "fast/tantivy_nl/6361a4696f3b4494969a49f4d95c0482.idx",
+   "bytes": 2786615
+  },
+  {
+   "path": "fast/tantivy_nl/6361a4696f3b4494969a49f4d95c0482.pos",
+   "bytes": 2027281
+  },
+  {
+   "path": "fast/tantivy_nl/6361a4696f3b4494969a49f4d95c0482.store",
+   "bytes": 613719
+  },
+  {
+   "path": "fast/tantivy_nl/6361a4696f3b4494969a49f4d95c0482.term",
+   "bytes": 820409
+  },
+  {
+   "path": "fast/tantivy_nl/e712e5a3672a43cd84a37363ac503306.fast",
+   "bytes": 161384
+  },
+  {
+   "path": "fast/tantivy_nl/e712e5a3672a43cd84a37363ac503306.fieldnorm",
+   "bytes": 308148
+  },
+  {
+   "path": "fast/tantivy_nl/e712e5a3672a43cd84a37363ac503306.idx",
+   "bytes": 2817230
+  },
+  {
+   "path": "fast/tantivy_nl/e712e5a3672a43cd84a37363ac503306.pos",
+   "bytes": 2044657
+  },
+  {
+   "path": "fast/tantivy_nl/e712e5a3672a43cd84a37363ac503306.store",
+   "bytes": 622331
+  },
+  {
+   "path": "fast/tantivy_nl/e712e5a3672a43cd84a37363ac503306.term",
+   "bytes": 824377
+  },
+  {
+   "path": "fast/tantivy_nl/meta.json",
+   "bytes": 2043
+  },
+  {
+   "path": "fast/tantivy_stmt/.managed.json",
+   "bytes": 990
+  },
+  {
+   "path": "fast/tantivy_stmt/.tantivy-meta.lock",
+   "bytes": 0
+  },
+  {
+   "path": "fast/tantivy_stmt/.tantivy-writer.lock",
+   "bytes": 0
+  },
+  {
+   "path": "fast/tantivy_stmt/1ea91dec25ba42dfa5b3bb4bd2e34653.fast",
+   "bytes": 162624
+  },
+  {
+   "path": "fast/tantivy_stmt/1ea91dec25ba42dfa5b3bb4bd2e34653.fieldnorm",
+   "bytes": 75396
+  },
+  {
+   "path": "fast/tantivy_stmt/1ea91dec25ba42dfa5b3bb4bd2e34653.idx",
+   "bytes": 7504104
+  },
+  {
+   "path": "fast/tantivy_stmt/1ea91dec25ba42dfa5b3bb4bd2e34653.pos",
+   "bytes": 1129678
+  },
+  {
+   "path": "fast/tantivy_stmt/1ea91dec25ba42dfa5b3bb4bd2e34653.store",
+   "bytes": 608363
+  },
+  {
+   "path": "fast/tantivy_stmt/1ea91dec25ba42dfa5b3bb4bd2e34653.term",
+   "bytes": 1272736
+  },
+  {
+   "path": "fast/tantivy_stmt/2f382abbc2094b6591a6a057333cd14c.fast",
+   "bytes": 165056
+  },
+  {
+   "path": "fast/tantivy_stmt/2f382abbc2094b6591a6a057333cd14c.fieldnorm",
+   "bytes": 74835
+  },
+  {
+   "path": "fast/tantivy_stmt/2f382abbc2094b6591a6a057333cd14c.idx",
+   "bytes": 7491421
+  },
+  {
+   "path": "fast/tantivy_stmt/2f382abbc2094b6591a6a057333cd14c.pos",
+   "bytes": 1130349
+  },
+  {
+   "path": "fast/tantivy_stmt/2f382abbc2094b6591a6a057333cd14c.store",
+   "bytes": 603367
+  },
+  {
+   "path": "fast/tantivy_stmt/2f382abbc2094b6591a6a057333cd14c.term",
+   "bytes": 1269141
+  },
+  {
+   "path": "fast/tantivy_stmt/6940936d9e7d437191e4b2f8826c540d.fast",
+   "bytes": 163677
+  },
+  {
+   "path": "fast/tantivy_stmt/6940936d9e7d437191e4b2f8826c540d.fieldnorm",
+   "bytes": 75080
+  },
+  {
+   "path": "fast/tantivy_stmt/6940936d9e7d437191e4b2f8826c540d.idx",
+   "bytes": 7443442
+  },
+  {
+   "path": "fast/tantivy_stmt/6940936d9e7d437191e4b2f8826c540d.pos",
+   "bytes": 1121498
+  },
+  {
+   "path": "fast/tantivy_stmt/6940936d9e7d437191e4b2f8826c540d.store",
+   "bytes": 605536
+  },
+  {
+   "path": "fast/tantivy_stmt/6940936d9e7d437191e4b2f8826c540d.term",
+   "bytes": 1265254
+  },
+  {
+   "path": "fast/tantivy_stmt/e973c98682424165804018d208c2ec1c.fast",
+   "bytes": 164022
+  },
+  {
+   "path": "fast/tantivy_stmt/e973c98682424165804018d208c2ec1c.fieldnorm",
+   "bytes": 74951
+  },
+  {
+   "path": "fast/tantivy_stmt/e973c98682424165804018d208c2ec1c.idx",
+   "bytes": 7463858
+  },
+  {
+   "path": "fast/tantivy_stmt/e973c98682424165804018d208c2ec1c.pos",
+   "bytes": 1122696
+  },
+  {
+   "path": "fast/tantivy_stmt/e973c98682424165804018d208c2ec1c.store",
+   "bytes": 604644
+  },
+  {
+   "path": "fast/tantivy_stmt/e973c98682424165804018d208c2ec1c.term",
+   "bytes": 1265488
+  },
+  {
+   "path": "fast/tantivy_stmt/meta.json",
+   "bytes": 1248
+  },
+  {
+   "path": "models/fastembed/CACHEDIR.TAG",
+   "bytes": 191
+  },
+  {
+   "path": "models/fastembed/.locks/.huggingface-shared-blobs.lock",
+   "bytes": 0
+  },
+  {
+   "path": "models/fastembed/.locks/models--Qdrant--bge-small-en-v1.5-onnx-Q/0d7726d0cdccb62ee17c03bd1595cff07199b8f8.lock",
+   "bytes": 0
+  },
+  {
+   "path": "models/fastembed/.locks/models--Qdrant--bge-small-en-v1.5-onnx-Q/51f1bd0addd6e859e42c2c8021a5e5461385bb676a649f4b269aa445449f2431.lock",
+   "bytes": 0
+  },
+  {
+   "path": "models/fastembed/.locks/models--Qdrant--bge-small-en-v1.5-onnx-Q/688882a79f44442ddc1f60d70334a7ff5df0fb47.lock",
+   "bytes": 0
+  },
+  {
+   "path": "models/fastembed/.locks/models--Qdrant--bge-small-en-v1.5-onnx-Q/75305659f7795d4549f0e23688b52fa20a32f925.lock",
+   "bytes": 0
+  },
+  {
+   "path": "models/fastembed/.locks/models--Qdrant--bge-small-en-v1.5-onnx-Q/9bbecc17cabbcbd3112c14d6982b51403b264bfa.lock",
+   "bytes": 0
+  },
+  {
+   "path": "models/fastembed/blobs/.huggingface-shared-blobs",
+   "bytes": 2
+  },
+  {
+   "path": "models/fastembed/blobs/aa/aaca296ced1def8c4e3df6cb215f78017b69427da86a9b725e77e8f68665ca8d",
+   "bytes": 66465124
+  },
+  {
+   "path": "models/fastembed/blobs/aa/aaca296ced1def8c4e3df6cb215f78017b69427da86a9b725e77e8f68665ca8d.lock",
+   "bytes": 0
+  },
+  {
+   "path": "models/fastembed/blobs/aa/aaca296ced1def8c4e3df6cb215f78017b69427da86a9b725e77e8f68665ca8d.refs",
+   "bytes": 112
+  },
+  {
+   "path": "models/fastembed/models--Qdrant--bge-small-en-v1.5-onnx-Q/files_metadata.json",
+   "bytes": 723
+  },
+  {
+   "path": "models/fastembed/models--Qdrant--bge-small-en-v1.5-onnx-Q/blobs/0d7726d0cdccb62ee17c03bd1595cff07199b8f8",
+   "bytes": 706
+  },
+  {
+   "path": "models/fastembed/models--Qdrant--bge-small-en-v1.5-onnx-Q/blobs/51f1bd0addd6e859e42c2c8021a5e5461385bb676a649f4b269aa445449f2431",
+   "bytes": 66465124
+  },
+  {
+   "path": "models/fastembed/models--Qdrant--bge-small-en-v1.5-onnx-Q/blobs/688882a79f44442ddc1f60d70334a7ff5df0fb47",
+   "bytes": 711396
+  },
+  {
+   "path": "models/fastembed/models--Qdrant--bge-small-en-v1.5-onnx-Q/blobs/75305659f7795d4549f0e23688b52fa20a32f925",
+   "bytes": 1242
+  },
+  {
+   "path": "models/fastembed/models--Qdrant--bge-small-en-v1.5-onnx-Q/blobs/9bbecc17cabbcbd3112c14d6982b51403b264bfa",
+   "bytes": 695
+  },
+  {
+   "path": "models/fastembed/models--Qdrant--bge-small-en-v1.5-onnx-Q/refs/main",
+   "bytes": 40
+  },
+  {
+   "path": "models/fastembed/models--Qdrant--bge-small-en-v1.5-onnx-Q/snapshots/aa8f8b060edb00e03bfdd08813a2949946c8ba55/config.json",
+   "bytes": 706
+  },
+  {
+   "path": "models/fastembed/models--Qdrant--bge-small-en-v1.5-onnx-Q/snapshots/aa8f8b060edb00e03bfdd08813a2949946c8ba55/model_optimized.onnx",
+   "bytes": 66465124
+  },
+  {
+   "path": "models/fastembed/models--Qdrant--bge-small-en-v1.5-onnx-Q/snapshots/aa8f8b060edb00e03bfdd08813a2949946c8ba55/special_tokens_map.json",
+   "bytes": 695
+  },
+  {
+   "path": "models/fastembed/models--Qdrant--bge-small-en-v1.5-onnx-Q/snapshots/aa8f8b060edb00e03bfdd08813a2949946c8ba55/tokenizer.json",
+   "bytes": 711396
+  },
+  {
+   "path": "models/fastembed/models--Qdrant--bge-small-en-v1.5-onnx-Q/snapshots/aa8f8b060edb00e03bfdd08813a2949946c8ba55/tokenizer_config.json",
+   "bytes": 1242
+  },
+  {
+   "path": "models/fastembed/models--Qdrant--bge-small-en-v1.5-onnx-Q/trees/aa8f8b060edb00e03bfdd08813a2949946c8ba55.json",
+   "bytes": 1156
+  },
+  {
+   "path": "models/potion-retrieval-32M/README.md",
+   "bytes": 3978
+  },
+  {
+   "path": "models/potion-retrieval-32M/config.json",
+   "bytes": 308
+  },
+  {
+   "path": "models/potion-retrieval-32M/model.safetensors",
+   "bytes": 129210456
+  },
+  {
+   "path": "models/potion-retrieval-32M/modules.json",
+   "bytes": 278
+  },
+  {
+   "path": "models/potion-retrieval-32M/tokenizer.json",
+   "bytes": 987354
+  }
+ ],
+ "total_compressed_bytes": 997782882,
+ "total_unpacked_bytes": 1613099623
+}

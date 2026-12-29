@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+runs/energy/cands.pt
+# large, ship as GitHub Release assets (see SHIPPING.md)
+runs/main/retriever.pt
+runs/main/pool_emb.pt
+data_current/pool_emb.pt
