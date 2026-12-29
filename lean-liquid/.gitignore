@@ -1,10 +1,9 @@
 __pycache__/
-ckpt/
 *.tmp
 mathlib-project/
 # tải từ Release (scripts/fetch_assets.py)
-weights/*.pt
 # dữ liệu bên thứ ba: dựng lại bằng setup.sh + collect.py + make_splits.py + shorten.py
 data/*.jsonl
 data/*.jsonl.gz
 results/*.jsonl
+ckpt/*/*step500.pt
