@@ -1,21 +1,23 @@
 #!/usr/bin/env python3
-"""Tải các tệp lớn (trọng số, kho Mathlib đóng gói) từ GitHub Release về đúng chỗ trong repo.
+"""Lấy các tệp lớn (trọng số, kho Mathlib đóng gói) lưu bằng Git LFS về đúng chỗ, kiểm tra SHA-256.
 
-Danh sách tệp, đường dẫn đích và SHA-256 nằm trong assets.tsv ở gốc repo.
+Danh sách tệp, đường dẫn và SHA-256 nằm trong assets.tsv ở gốc repo.
+Cách thường dùng là `git lfs pull`. Script này dùng khi máy không có git-lfs: nó tải từng tệp
+qua địa chỉ media.githubusercontent.com của GitHub, chỉ dùng thư viện chuẩn của Python.
 
     python3 scripts/fetch_assets.py                 # tải tất cả
     python3 scripts/fetch_assets.py mathlib-db      # chỉ các tệp có đường dẫn bắt đầu bằng mathlib-db/
     python3 scripts/fetch_assets.py --no-ckpt       # bỏ checkpoint huấn luyện (khoảng 620 MB)
     python3 scripts/fetch_assets.py --check         # chỉ kiểm tra SHA-256 các tệp đã có
 
-Máy không có mạng: tải các tệp trên trang Release bằng máy khác, chép vào thư mục downloads/
-ở gốc repo, rồi chạy `python3 scripts/fetch_assets.py --from downloads`.
-Chỉ dùng thư viện chuẩn của Python.
+Máy không có mạng: chạy script này (hoặc `git lfs pull`) trên máy có mạng rồi chép cả repo sang,
+hoặc chép các tệp (đặt tên như cột asset trong assets.tsv) vào thư mục downloads/ rồi chạy
+`python3 scripts/fetch_assets.py --from downloads`.
 """
 import argparse, hashlib, os, shutil, sys, urllib.request
 
 REPO = 'blacknull1999/energy-network'
-TAG = 'v0.1.0'
+BRANCH = 'claude/project-thread-sbetol'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
@@ -30,7 +32,7 @@ def sha256(path):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('prefix', nargs='*', help='chỉ lấy tệp có đường dẫn bắt đầu bằng các tiền tố này')
-    ap.add_argument('--tag', default=TAG)
+    ap.add_argument('--branch', default=BRANCH)
     ap.add_argument('--from', dest='src', help='thư mục chứa các tệp đã tải sẵn (không dùng mạng)')
     ap.add_argument('--no-ckpt', action='store_true')
     ap.add_argument('--check', action='store_true')
@@ -60,7 +62,7 @@ def main():
         if a.src:
             shutil.copyfile(os.path.join(a.src, name), tmp)
         else:
-            url = f'https://github.com/{REPO}/releases/download/{a.tag}/{name}'
+            url = f'https://media.githubusercontent.com/media/{REPO}/{a.branch}/{path}'
             print('tải   ', url, f'({size / 1e6:.0f} MB)')
             with urllib.request.urlopen(url) as r, open(tmp, 'wb') as f:
                 shutil.copyfileobj(r, f, 1 << 20)

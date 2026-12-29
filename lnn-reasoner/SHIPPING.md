@@ -1,5 +1,7 @@
 # Cách đẩy lnn-reasoner lên GitHub
 
+> Đã đẩy lên repo energy-network: các tệp lớn nằm trong Git LFS (không dùng Release). Xem README.md ở gốc repo.
+
 Thư mục này đã sẵn sàng làm một repo (hoặc thư mục con `lnn-reasoner/` trong repo chung).
 
 ## Đưa thẳng vào git (tổng khoảng 15 MB)

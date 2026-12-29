@@ -1,7 +1,6 @@
 __pycache__/
 *.tmp
 mathlib-project/
-# tải từ Release (scripts/fetch_assets.py)
 # dữ liệu bên thứ ba: dựng lại bằng setup.sh + collect.py + make_splits.py + shorten.py
 data/*.jsonl
 data/*.jsonl.gz

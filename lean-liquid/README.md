@@ -80,7 +80,7 @@ Shorten one proof: `python3 -c "from generate import Shortener; S=Shortener('wei
 then check each candidate with `repl.Repl(header).check(...)`.
 
 ## Files not in git
-- `weights/*.pt` and the training checkpoints `ckpt/small_*/last.pt` are GitHub release assets: `python3 ../scripts/fetch_assets.py lean-liquid`.
+- `weights/*.pt` and the training checkpoints `ckpt/small_*/last.pt` are stored with Git LFS (`git lfs pull`, or `python3 ../scripts/fetch_assets.py lean-liquid`).
 - Third-party proof data (`data/raw.jsonl.gz`, `shorten_in.jsonl.gz`, `pairs_real.jsonl`, `test_*.jsonl`) and per-problem
   results (`results/*.jsonl`) are not redistributed, because their sources state no license that allows it.
   Rebuild: `bash setup.sh`, `python3 collect.py`, `python3 make_splits.py` (uses `data/ids/shorten_in_ids.txt` to pick the

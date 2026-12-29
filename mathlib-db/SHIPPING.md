@@ -1,5 +1,7 @@
 # Cách đẩy mã và dữ liệu lên GitHub
 
+> Đã đẩy lên repo energy-network: các tệp lớn nằm trong Git LFS (không dùng Release). Xem README.md ở gốc repo.
+
 Bố cục thư mục (sẵn sàng làm một repo):
 
 ```

@@ -1,12 +1,12 @@
 # Nguồn dữ liệu và giấy phép bên thứ ba
 
-Dữ liệu được phân phối lại trong repo này hoặc trên Release:
+Dữ liệu được phân phối lại trong repo này (một phần qua Git LFS):
 
 | Dữ liệu | Có trong | Nguồn | Giấy phép |
 |---|---|---|---|
-| Phát biểu, docstring, mã nguồn chứng minh, đồ thị phụ thuộc suy từ mã nguồn | `mathlib-db` (Release), `lnn-reasoner/*.parquet`, `lnn-reasoner/runs/*.json` | [Mathlib](https://github.com/leanprover-community/mathlib4) (commit `e15f7cd` và `534cf0b`) | Apache-2.0 |
-| Cạnh phụ thuộc chính xác, số liệu đồ thị, `tactic_usage` | `mathlib-db` (Release), `lnn-reasoner/data/` | Hugging Face `MathNetwork/MathlibGraph`, revision `8c706461` (bài "The Network Structure of Mathlib") | Apache-2.0 |
-| Vector ngữ nghĩa trong kho `mathlib-db` | `mathlib-db` (Release) | sinh bằng model2vec `potion-retrieval-32M` và `BAAI/bge-small-en-v1.5` | MIT |
+| Phát biểu, docstring, mã nguồn chứng minh, đồ thị phụ thuộc suy từ mã nguồn | `mathlib-db/pack`, `lnn-reasoner/*.parquet`, `lnn-reasoner/runs/*.json` | [Mathlib](https://github.com/leanprover-community/mathlib4) (commit `e15f7cd` và `534cf0b`) | Apache-2.0 |
+| Cạnh phụ thuộc chính xác, số liệu đồ thị, `tactic_usage` | `mathlib-db/pack`, `lnn-reasoner/data/` | Hugging Face `MathNetwork/MathlibGraph`, revision `8c706461` (bài "The Network Structure of Mathlib") | Apache-2.0 |
+| Vector ngữ nghĩa trong kho `mathlib-db` | `mathlib-db/pack` | sinh bằng model2vec `potion-retrieval-32M` và `BAAI/bge-small-en-v1.5` | MIT |
 
 Mọi trọng số mô hình (`lean-liquid/weights`, checkpoint, `lnn-reasoner/runs`) được huấn luyện từ đầu trong dự án này.
 
