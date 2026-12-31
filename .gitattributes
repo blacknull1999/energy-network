@@ -8,3 +8,4 @@ mathlib-db/hf/MathlibGraph/**/*.csv filter=lfs diff=lfs merge=lfs -text
 mathlib-db/hf/MathlibGraph/*.csv filter=lfs diff=lfs merge=lfs -text
 mathlib-db/hf/MathlibGraph/*.ndjson filter=lfs diff=lfs merge=lfs -text
 third_party/**/*.tar.gz filter=lfs diff=lfs merge=lfs -text
+lnn-reasoner/lpbench/model*/*.safetensors filter=lfs diff=lfs merge=lfs -text

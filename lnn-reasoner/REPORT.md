@@ -142,3 +142,10 @@ Với 3 bài `proof_wanted` có phát biểu tự đủ (`Matrix.det_map'`, `Mat
 
 `runs/summary_metrics.json`, `runs/main/retriever_results.json`, `runs/baselines.json`, `runs/energy/energy_results_{cfc,deepsets}.json`,
 `runs/energy/langevin_tuning.json`, `runs/tactics/tactic_results.json`, `runs/proof_wanted_eval.json`, `runs/proof_wanted_eval_currentpool.json`, `runs/lean_check.json`, `runs/lean_proof_wanted_attempts.lean`.
+
+## 9. Cập nhật 30/12/2026: so trực tiếp với LeanPremise (`lpbench/`)
+
+Bộ gợi ý mới (MiniLM-L6 23 triệu tham số tinh chỉnh bằng đối chiếu có che + mẫu âm khó cùng tệp, rồi xếp lại bằng đồ thị dùng chung/phụ thuộc),
+đo trên 271 định lý của chính tập thử LeanHammer, cùng ứng viên được phép dùng và cùng đầu vào với LeanPremise:
+R@16 66,3 / R@32 73,2 (LeanPremise bài báo 67,7 / 78,6; bản mới nhất của họ 45,3 / 51,9); đủ hết tiền đề trong top 16: 51,3% so với 46,1%.
+Lean (simp + aesop, không bộ chứng minh ngoài) chứng minh 59/271, LeanPremise bài báo 50, tiền đề thật 57. Chi tiết và giới hạn: `lpbench/README.md`.

@@ -6,7 +6,7 @@ Ba công cụ AI cho Lean 4 / Mathlib, chạy offline trên CPU.
 |---|---|
 | [`mathlib-db/`](mathlib-db/README.md) | Toàn bộ Mathlib (393.427 khai báo) trong một kho truy xuất tốc độ cao: LMDB, Tantivy (Rust), đồ thị phụ thuộc mmap, vector ngữ nghĩa. Tìm theo tên, từ khoá, ký hiệu, cấu trúc, ngôn ngữ tự nhiên, suy ngược ghép mảnh. Có công cụ tự cập nhật theo Mathlib. |
 | [`lean-liquid/`](lean-liquid/README.md) | Mạng nơ-ron lỏng (LTC/CfC + attention) 17 triệu tham số, huấn luyện từ đầu, rút gọn chứng minh Lean; mọi đầu ra được Lean kiểm tra. |
-| [`lnn-reasoner/`](lnn-reasoner/README.md) | Bộ suy luận năng lượng dùng ô CfC: gợi ý tiền đề, luồng ghép mảnh và khung tactic cho bài chưa có lời giải. Kết quả trong [`REPORT.md`](lnn-reasoner/REPORT.md). |
+| [`lnn-reasoner/`](lnn-reasoner/README.md) | Bộ suy luận năng lượng dùng ô CfC: gợi ý tiền đề, luồng ghép mảnh và khung tactic cho bài chưa có lời giải. Kết quả trong [`REPORT.md`](lnn-reasoner/REPORT.md). So trực tiếp với LeanPremise trên tập thử của họ: [`lnn-reasoner/lpbench/`](lnn-reasoner/lpbench/README.md). |
 
 `lnn-reasoner` dùng kho của `mathlib-db` (`--db ../mathlib-db/data`).
 
@@ -31,6 +31,8 @@ Không có git-lfs: `python3 scripts/fetch_assets.py` tải từng tệp qua HTT
 |---|---|
 | `mathlib-db/pack/mathlib-db-e15f7cd33649.tar.gz.part000` … `part010` | 11 phần, tổng 998 MB (kho dựng sẵn, Mathlib commit `e15f7cd`) |
 | `lean-liquid/weights/liquid17m_full_rewrite.pt`, `liquid17m_line_edit.pt` | 34,5 MB mỗi tệp |
+| `lnn-reasoner/lpbench/model/model.safetensors` | 87 MB (float32) |
+| `lnn-reasoner/lpbench/model_fp16/model.safetensors` | 43 MB (float16) |
 | `lnn-reasoner/runs/main/retriever.pt` | 60 MB |
 | `lnn-reasoner/runs/main/pool_emb.pt` | 86 MB |
 | `lnn-reasoner/data_current/pool_emb.pt` | 108 MB |
