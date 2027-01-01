@@ -33,6 +33,7 @@ Không có git-lfs: `python3 scripts/fetch_assets.py` tải từng tệp qua HTT
 | `lean-liquid/weights/liquid17m_full_rewrite.pt`, `liquid17m_line_edit.pt` | 34,5 MB mỗi tệp |
 | `lnn-reasoner/lpbench/model/model.safetensors` | 87 MB (float32) |
 | `lnn-reasoner/lpbench/model_fp16/model.safetensors` | 43 MB (float16) |
+| `lnn-reasoner/lpbench/model_v2/model.safetensors` | 87 MB (bản v2, float32) |
 | `lnn-reasoner/runs/main/retriever.pt` | 60 MB |
 | `lnn-reasoner/runs/main/pool_emb.pt` | 86 MB |
 | `lnn-reasoner/data_current/pool_emb.pt` | 108 MB |

@@ -57,3 +57,18 @@ Huấn luyện: 121.870 định lý (bỏ toàn bộ 771 định lý thử/kiể
 - Mã: `lpcorpus.py` (dựng lại kho LeanPremise đúng thứ tự vector của họ), `build_bench.py`, `eval_lp.py`, `eval_lp420.py`, `embed_lp420*.py`, `prep_train.py`, `train_enc.py`, `rerank3.py`, `lean_hammer.py`.
 
 Dữ liệu tải từ Hugging Face: `hanwenzhu/leandojo_data_hammer`, `l3lab/lean-premises` (nhánh v4.28.0), `hanwenzhu/all-distilroberta-v1-lr2e-4-bs256-nneg3-ml-ne2` (nhánh v4.20.0), `l3lab/all-distilroberta-v1-lr2e-4-bs256-nneg3-ml-ne2` (v4.28.0), `sentence-transformers/all-MiniLM-L6-v2`.
+
+## Bản v2 (1/1/2027): huấn luyện lại theo cách tinyasr trên dữ liệu Mathlib mới
+
+- Dữ liệu: 419.994 trạng thái chứng minh (mathlib-initiative `mathlib-tactics`, Apache-2.0, Mathlib `58f6e1a` ngày 18/12/2026; tiền đề = hằng số dùng trong phần chứng minh của trạng thái đó, giao với kho định lý) + 127.870 phát biểu gốc = 547.864 mẫu. Giữ riêng 771 định lý thử/kiểm định của LeanHammer (định vị theo dòng trong mã nguồn, 81 tệp không định vị được thì bỏ cả tệp).
+- Cách học (theo tinyasr): bf16 trên nhân AMX (nhanh 1,5 lần float32), lô 64 xếp theo độ dài, khởi động 300 bước rồi giảm tuyến tính về 1% ở cuối, lấy trung bình 3 checkpoint cuối (7.000, 8.000, 8.512). Khởi tạo từ bản v1. 8.512 bước, khoảng 12,5 giờ trên 4 nhân.
+- Burn (Rust) đã đo: ndarray 226 GFLOP/s so với PyTorch float32 560 và bf16 3.200 GFLOP/s; `burn-cpu` không biên dịch được (thiếu LLVM), nên giữ PyTorch.
+
+| Trên 271 bài thử | R@1 | R@5 | R@10 | R@16 | R@32 | R@64 | Đủ hết @16 | MRR | Lean (/271) |
+|---|---|---|---|---|---|---|---|---|---|
+| LeanPremise bài báo | 20,6 | 43,2 | 57,7 | **67,7** | **78,6** | **87,0** | 46,1 | **0,491** | 50 |
+| v1 + đồ thị | 16,2 | 44,1 | 57,9 | 66,3 | 73,2 | 79,6 | **51,3** | 0,432 | **59** |
+| v2, chỉ vector | **21,9** | 42,1 | 55,0 | 62,2 | 69,8 | 77,2 | 46,9 | 0,464 | 56 |
+| v2 + đồ thị | 20,7 | **45,7** | **58,8** | 65,3 | 74,2 | 80,6 | 49,1 | 0,484 | **59** |
+
+Trên 293 bài kiểm định (dùng để chọn trọng số), v2 + đồ thị đạt R@16 69,8 / R@32 77,0, so với v1 + đồ thị 67,0 / 76,7. Lean: v2 + đồ thị hơn LeanPremise 19 bài, thua 10 (McNemar p = 0,14); gộp hai bên 69. Mô hình: `model_v2/` (float32, 87 MB).
