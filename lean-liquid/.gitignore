@@ -1,8 +1,7 @@
 __pycache__/
 *.tmp
 mathlib-project/
-# dữ liệu bên thứ ba: dựng lại bằng setup.sh + collect.py + make_splits.py + shorten.py
-data/*.jsonl
-data/*.jsonl.gz
-results/*.jsonl
 ckpt/*/*step500.pt
+# bản chưa nén của data/raw.jsonl.gz và data/shorten_in.jsonl.gz
+data/raw.jsonl
+data/shorten_in.jsonl

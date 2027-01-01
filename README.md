@@ -42,10 +42,7 @@ Máy không có mạng: clone (có LFS) trên máy có mạng rồi chép cả t
 
 ## Không đưa lên repo, và cách lấy lại
 
-- **Dữ liệu chứng minh của bên thứ ba trong `lean-liquid/data/`** (`raw.jsonl.gz`, `shorten_in.jsonl.gz`, `pairs_real.jsonl`, `test_*.jsonl`) và kết quả từng bài `lean-liquid/results/*.jsonl`:
-  lấy từ goedel-workbook-lean427, DeepSeek-Prover-V2, Seed-Prover, Kimina-Prover và trang demo ProofOptimizer. Các nguồn này không ghi rõ giấy phép cho phép phân phối lại dữ liệu, nên repo chỉ có cách tải và dựng lại:
-  `bash setup.sh && python3 collect.py && python3 make_splits.py`, rồi `shorten.py` cho `pairs_real.jsonl` (xem `lean-liquid/README.md`).
-  Bảng tổng hợp kết quả (`results/summary*.txt`, `results_summary.json`) vẫn có trong repo.
+- `lean-liquid/data/raw.jsonl` và `shorten_in.jsonl` (bản chưa nén): giải nén từ `raw.jsonl.gz`, `shorten_in.jsonl.gz` có trong repo.
 - **Bản Mathlib đã biên dịch và các gói phụ thuộc** (batteries, aesop, …): bản trên máy dự án không đầy đủ, nên repo chỉ có mã nguồn Mathlib v4.21.0 (`third_party/mathlib4/`). `lean-liquid/setup.sh` tải Lean 4.21.0, bản Mathlib biên dịch sẵn và REPL.
 - `mathlib-db/data/` (1,6 GB sau khi giải nén) và `lnn-reasoner/runs/energy/cands.pt` (bộ đệm tạm): dựng lại hoặc giải nén từ `mathlib-db/pack/`.
 

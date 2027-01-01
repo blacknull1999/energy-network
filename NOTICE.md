@@ -12,12 +12,13 @@ Dữ liệu được phân phối lại trong repo này (một phần qua Git LF
 
 Mọi trọng số mô hình (`lean-liquid/weights`, checkpoint, `lnn-reasoner/runs`) được huấn luyện từ đầu trong dự án này.
 
-Dữ liệu không được phân phối lại vì nguồn không ghi rõ giấy phép cho phép, chỉ có script tải về
-(`lean-liquid/setup.sh`, `collect.py`, `make_splits.py`):
+Dữ liệu chứng minh của bên thứ ba trong `lean-liquid/data/` và `lean-liquid/results/*.jsonl` được đưa lên theo yêu cầu của chủ repo.
+Các nguồn dưới đây không ghi rõ giấy phép cho dữ liệu này (kiểm tra ngày 29/12/2026), nên quyền thuộc về tác giả gốc; repo chỉ ghi nguồn:
 
-- [mike1729/goedel-workbook-lean427](https://github.com/mike1729/goedel-workbook-lean427): chứng minh DeepSeek-Prover-V1.5 cho Lean Workbook
-- [deepseek-ai/DeepSeek-Prover-V2](https://github.com/deepseek-ai/DeepSeek-Prover-V2): lời giải miniF2F
-- [ByteDance-Seed/Seed-Prover](https://github.com/ByteDance-Seed/Seed-Prover): chứng minh IMO
-- [MoonshotAI/Kimina-Prover-Preview](https://github.com/MoonshotAI/Kimina-Prover-Preview): lời giải miniF2F test
-- [Goedel-LM/Goedel-Prover-V2](https://github.com/Goedel-LM/Goedel-Prover-V2)
-- [proof-optimizer/proof-optimizer.github.io](https://github.com/proof-optimizer/proof-optimizer.github.io): bộ kiểm tra demo ProofOptimizer (Gu và cs., arXiv 2510.15700)
+- [mike1729/goedel-workbook-lean427](https://github.com/mike1729/goedel-workbook-lean427): 29.750 chứng minh DeepSeek-Prover-V1.5 cho Lean Workbook (`raw.jsonl.gz`, `shorten_in.jsonl.gz`, `pairs_real.jsonl`)
+- [deepseek-ai/DeepSeek-Prover-V2](https://github.com/deepseek-ai/DeepSeek-Prover-V2): 438 lời giải miniF2F (giấy phép của repo chỉ nói về code và mô hình)
+- [ByteDance-Seed/Seed-Prover](https://github.com/ByteDance-Seed/Seed-Prover): 115 chứng minh IMO
+- [MoonshotAI/Kimina-Prover-Preview](https://github.com/MoonshotAI/Kimina-Prover-Preview): 197 lời giải miniF2F test (`test_extra.jsonl`)
+- [Goedel-LM/Goedel-Prover-V2](https://github.com/Goedel-LM/Goedel-Prover-V2) và [proof-optimizer/proof-optimizer.github.io](https://github.com/proof-optimizer/proof-optimizer.github.io): 272 bài kiểm tra kèm chứng minh gốc và bản rút gọn của ProofOptimizer (Gu và cs., arXiv 2510.15700) (`test_po.jsonl`, `test_minif2f.jsonl`, `test_putnam_imo.jsonl`, `results/*.jsonl`)
+
+Script tải lại từ nguồn gốc: `lean-liquid/setup.sh`, `collect.py`, `make_splits.py`.
