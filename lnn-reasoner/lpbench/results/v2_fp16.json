@@ -1,0 +1,77 @@
+{
+ "model": "model_v2_fp16 (v2 averaged, weights stored float16, 45 MB)",
+ "max_weight_abs_diff_vs_fp32": 0.00182,
+ "dense": {
+  "valid": {
+   "R@1": 15.51,
+   "R@5": 41.88,
+   "R@10": 55.41,
+   "R@16": 64.08,
+   "R@32": 73.09,
+   "R@64": 79.44,
+   "Full@16": 48.12,
+   "Full@32": 58.02,
+   "MRR": 0.4362,
+   "n": 293
+  },
+  "test": {
+   "R@1": 21.88,
+   "R@5": 42.13,
+   "R@10": 55.0,
+   "R@16": 62.23,
+   "R@32": 69.81,
+   "R@64": 77.24,
+   "Full@16": 46.86,
+   "Full@32": 54.61,
+   "MRR": 0.464,
+   "n": 271
+  }
+ },
+ "graph_fusion": {
+  "valid": {
+   "R@1": 16.34,
+   "R@5": 45.57,
+   "R@10": 61.23,
+   "R@16": 69.84,
+   "R@32": 76.95,
+   "R@64": 82.3,
+   "Full@16": 54.27,
+   "Full@32": 62.12,
+   "MRR": 0.4656,
+   "n": 293
+  },
+  "test": {
+   "R@1": 20.73,
+   "R@5": 45.71,
+   "R@10": 59.01,
+   "R@16": 65.31,
+   "R@32": 74.2,
+   "R@64": 80.65,
+   "Full@16": 49.08,
+   "Full@32": 60.15,
+   "MRR": 0.4837,
+   "n": 271
+  }
+ },
+ "top16_overlap_with_fp32": 0.9986,
+ "top32_overlap_with_fp32": 0.9987,
+ "speed_4threads_ms": {
+  "fp32": {
+   "single": 6.2,
+   "batch256_per_item": 6.47
+  },
+  "fp16_weights_fp32_compute": {
+   "single": 6.0,
+   "batch256_per_item": 6.41
+  },
+  "fp16_weights_bf16_compute": {
+   "single": 5.9,
+   "batch256_per_item": 2.82
+  },
+  "fp16_compute": {
+   "single": 4.3,
+   "batch256_per_item": 2.04
+  }
+ },
+ "note": "Batch timing uses premise texts (longer than typical goal states). Lean check not re-run."
+}

@@ -72,3 +72,16 @@ Dữ liệu tải từ Hugging Face: `hanwenzhu/leandojo_data_hammer`, `l3lab/le
 | v2 + đồ thị | 20,7 | **45,7** | **58,8** | 65,3 | 74,2 | 80,6 | 49,1 | 0,484 | **59** |
 
 Trên 293 bài kiểm định (dùng để chọn trọng số), v2 + đồ thị đạt R@16 69,8 / R@32 77,0, so với v1 + đồ thị 67,0 / 76,7. Lean: v2 + đồ thị hơn LeanPremise 19 bài, thua 10 (McNemar p = 0,14); gộp hai bên 69. Mô hình: `model_v2/` (float32, 87 MB).
+
+## v2 nén float16 và float8
+
+| Bản | Thư mục | Dung lượng | top 1 | top 5 | top 16 | top 32 |
+|---|---|---|---|---|---|---|
+| float32 | `model_v2` | 91 MB | 20,7 | 45,7 | 65,3 | 74,2 |
+| float16 | `model_v2_fp16` | 45 MB | 20,7 | 45,7 | 65,3 | 74,2 |
+| float8 e4m3 | `model_v2_fp8` | 23 MB | 20,7 | 45,6 | 65,5 | 74,5 |
+| float8 e5m2 (không lưu) | | 23 MB | 21,2 | 46,4 | 65,0 | 73,9 |
+
+Đo trên 271 bài thử, có xếp lại bằng đồ thị (`fuse_eval.py`). float8 lưu mỗi hàng trọng số một hệ số tỉ lệ; bias và LayerNorm giữ float16 (`quant_fp8.py`). Nạp bằng `load_fp8.py` rồi chạy ở float16.
+
+Tốc độ mã hoá (4 nhân CPU, mỗi bài khi chạy lô 256): float16 2,1 ms, bf16 2,6 ms, float32 6,6 ms, float8 chạy thẳng bằng `torch._scaled_mm` 6,9 ms. CPU này không có phần cứng float8, nên float8 chỉ có lợi khi lưu trữ (`fp8_speed.py`). Số liệu đầy đủ: `results/v2_fp16.json`, `results/v2_fp8.json`.
